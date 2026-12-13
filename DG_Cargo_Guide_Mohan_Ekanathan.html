@@ -1,0 +1,1426 @@
+<!DOCTYPE html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>DG Cargo Guide – Mohan Ekanathan</title>
+<meta name="description" content="Free awareness guide to dangerous goods (DG) cargo: the 9 hazard classes, air and sea rules, a process tree, a Find your path checklist, labels and marks, and who does what. Awareness only; does not classify or approve shipments.">
+<meta name="claude:search" content="An interactive guide to dangerous goods (DG) cargo by air and sea. Readers learn what DG is, which rules govern each transport mode, and explore the nine UN hazard classes in a collapsible process tree that runs from classes to divisions, categories and everyday goods types, with packing group chips, air and sea status, checks and red flags. Green-and-white learning module with a step-by-step Find your path wizard that builds a shipment checklist; similar to a training handbook or hazmat reference.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: header, tree panel (cards in fixed columns) + detail panel, timeline panel full width below */
+:root{
+  --bg:#f2f6f1; --panel:#ffffff; --card:#f6faf5; --fg:#0f3d1a; --muted:#4d6b55; --line:#c5d6c8; --grid:#e2ece3;
+  --brand:#138013; --on-brand:#ffffff; 
+  --accent:#ff5f00; --accent-ink:#b84300; --steel:#138013; --high:#c0392b; --high-bg:#fdeeec; --chip:#e4efe5;
+  --s1:#5f7466; --s2:#5f7466; --s3:#5f7466; --s4:#5f7466; --s5:#5f7466; --s6:#5f7466; --s7:#5f7466; --s8:#5f7466; --c-blue:#2e7d9a; --c-amber:#d48a00;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1a10; --panel:#12251a; --card:#183020; --fg:#e6f2e8; --muted:#9bb8a2; --line:#2f4a38; --grid:#1d3325;
+  --brand:#1f9a23; --on-brand:#ffffff; 
+  --accent:#ff7a26; --accent-ink:#ffa366; --steel:#4cc35a; --high:#ff7b6b; --high-bg:#3a1d18; --chip:#1e3626;
+  --s1:#9bb8a2; --s2:#9bb8a2; --s3:#9bb8a2; --s4:#9bb8a2; --s5:#9bb8a2; --s6:#9bb8a2; --s7:#9bb8a2; --s8:#9bb8a2; --c-blue:#6bb8d6; --c-amber:#f0b43c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1a10; --panel:#12251a; --card:#183020; --fg:#e6f2e8; --muted:#9bb8a2; --line:#2f4a38; --grid:#1d3325;
+  --brand:#1f9a23; --on-brand:#ffffff; 
+  --accent:#ff7a26; --accent-ink:#ffa366; --steel:#4cc35a; --high:#ff7b6b; --high-bg:#3a1d18; --chip:#1e3626;
+  --s1:#9bb8a2; --s2:#9bb8a2; --s3:#9bb8a2; --s4:#9bb8a2; --s5:#9bb8a2; --s6:#9bb8a2; --s7:#9bb8a2; --s8:#9bb8a2; --c-blue:#6bb8d6; --c-amber:#f0b43c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;max-width:1500px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;border-bottom:3px solid var(--accent);padding-bottom:14px}
+.brand{border-radius:8px;padding:10px 14px;border:1px solid var(--line);flex:0 0 auto}
+.wm{background:var(--panel);border:0;border-left:4px solid var(--brand);border-radius:0 8px 8px 0;padding:6px 16px}
+.wm-name{font-family:var(--display);font-weight:700;font-size:1.55rem;line-height:1.1;letter-spacing:.01em;color:var(--brand)}
+.wm-role{font-size:12.5px;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:.02em}
+.wm-pn{font-size:.53em;font-weight:600;letter-spacing:1px;color:inherit;vertical-align:baseline}
+.wm-li{display:inline-block;margin-top:4px;font-size:12px;font-weight:600;color:var(--brand);text-decoration:none}.wm-li:hover{text-decoration:underline}
+.htext{flex:1 1 380px;min-width:0}
+h1{color:var(--brand)}
+.hb{flex:0 0 auto;display:flex;flex-direction:column;gap:6px;align-items:flex-start;max-width:100%}
+.hbbtn{display:flex;align-items:center;gap:12px;background:var(--brand);color:var(--on-brand);border:0;border-radius:6px;padding:10px 16px;font:inherit;cursor:pointer;text-align:left}
+.hbbtn:hover{filter:brightness(1.08)}.hbbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hbbtn .ext{background:var(--accent);color:#fff;font-family:var(--mono);font-size:11px;font-weight:700;border-radius:3px;padding:3px 6px}
+.hbbtn b{display:block;font-size:15px}.hbbtn small{display:block;font-size:12px;opacity:.85}
+.hbmsg{font-size:12px;color:var(--muted);max-width:32ch}
+footer{border-top:3px solid var(--brand);padding-top:14px;display:grid;gap:8px;font-size:13px;color:var(--muted)}
+footer .cav{max-width:110ch}
+footer .cav b{color:var(--accent-ink)}
+footer .copy{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+footer a{color:var(--brand);font-weight:600}
+footer .legal{max-width:110ch}footer .legal p{margin:0 0 4px}footer .legal b{color:var(--brand)}
+.tpl-hb{padding:16px 16px 0}
+header{gap:10px 22px;padding-bottom:10px}header .brand{padding:6px 14px}header h1{font-size:clamp(1.35rem,2.3vw,1.85rem);line-height:1.2}header .sub{max-width:none;margin-top:3px;line-height:1.45}
+footer{gap:6px;padding-top:10px;font-size:12.5px;line-height:1.45}footer .cav,footer .legal{max-width:none;margin:0}footer .legal p{margin:0 0 2px}footer .legal .cav b{color:var(--accent-ink)}footer .legal .cr{margin-top:6px}footer .legal .ctr{text-align:center}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,3vw,2.2rem);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 0;max-width:72ch}
+.tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;min-width:0}
+.phead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.phead h2{font-family:var(--display);font-size:1.15rem;margin:0}.ftog{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font:inherit;color:inherit}.ftog:focus-visible{outline:2px solid var(--accent,#FF5F00);outline-offset:3px;border-radius:3px}.ftog .car{display:inline-block;width:1em;color:var(--muted);font-size:.9em}.fold:not(.folded) .fhint{display:none}.folded>:not(.phead),.folded .phead .tools{display:none}.folded .phead{border-bottom:0}
+
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+body.fullw .wrap{max-width:none}
+#fullw[aria-pressed=true]{background:var(--brand);color:var(--panel);border-color:var(--brand)}
+button,input[type=date]{font:500 13px var(--body);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label.inl{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:8px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);padding:10px 16px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.roles{display:flex;flex-wrap:wrap;align-items:center;gap:6px 6px;padding:10px 16px 0;font-size:13px}.roles .rl{color:var(--muted);margin-right:4px}.roles button{flex:0 0 auto;padding:4px 12px;border-radius:999px}.roles button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}.roles .rsum{color:var(--muted);margin-left:6px}
+.sw{width:12px;height:12px;border-radius:2px;display:inline-block}
+.main{display:block}
+
+.scroll{overflow:visible;padding-bottom:6px}
+.tl-scroll{overflow-x:auto}
+svg text{font-family:var(--body);fill:var(--fg)}
+.node{cursor:pointer}
+.node:focus{outline:none}
+.node:focus-visible rect.box{stroke:var(--accent);stroke-width:2.5}
+.node rect.box{transition:stroke .15s}
+.node:hover rect.box{stroke:var(--accent)}
+.link{fill:none;stroke:var(--line);stroke-width:1.5}
+#detail{border-top:1px solid var(--line);padding:16px}
+.sc-head{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:flex-start;border-left:4px solid var(--c,var(--accent));padding:2px 0 2px 14px;margin-bottom:14px}
+.sc-head>div:first-child{flex:1 1 420px;min-width:0}
+.sc-head h3{font:700 1.3rem var(--display);margin:2px 0 4px}
+.sc-head p{margin:0 0 6px;color:var(--muted);max-width:90ch}
+.sc-tpl{flex:0 1 340px;display:flex;flex-direction:column;gap:6px;min-width:260px}
+.sc-tpl b{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.scard{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:6px;background:var(--card);padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:6px;scroll-margin:80px}
+.scard.is-gap{border-top-color:var(--high);background:var(--high-bg)}
+.scard.is-tool{border-top-color:var(--steel)}
+.scard.on{outline:3px solid var(--accent);outline-offset:1px}
+.scard h4{margin:0;font:600 15px var(--display);display:flex;gap:8px;align-items:center}
+.scard p{margin:0;font-size:13.5px}
+.scard ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:13px}
+.scard li{border-top:1px dashed var(--line);padding-top:5px}
+.scard li b{font-weight:600}.scard li span:not(.gtag):not(.ttag){display:block;color:var(--muted)}
+.scard li.g b{color:var(--high)}
+.gtag,.ttag{font:700 10px var(--mono);text-transform:uppercase;padding:1px 5px;border-radius:3px;color:var(--panel);background:var(--high)}.ttag{background:var(--steel)}
+.sc-pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sc-g{font:600 12px var(--body);color:var(--high)}
+.scard .src{margin-top:auto}
+.stagecard{cursor:pointer}.stagecard:hover{border-color:var(--accent)}.stagecard:focus-visible{outline:2px solid var(--accent)}
+.sc-open{margin-top:auto;font-weight:600;font-size:13px;color:var(--brand)}
+aside h3{font-family:var(--display);font-size:1.25rem;margin:4px 0 8px;text-wrap:balance}
+aside p{margin:0 0 10px}
+.path{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.pill{display:inline-block;font:600 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:3px}
+.pill.gap{background:var(--high);color:var(--panel)}
+.pill.tool{background:var(--steel);color:var(--panel)}
+.pill.doc{background:var(--chip);color:var(--fg)}
+.src{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+ul.kids{margin:0;padding-left:18px}
+.tl-note{padding:0 16px 14px;color:var(--muted);font-size:13px;max-width:100ch}.tl-note.crit{padding-top:12px;margin:0;color:var(--fg)}
+.bar{cursor:default}
+.bar:hover rect{filter:brightness(1.08)}
+.kpi{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 16px 0;font-size:13px;color:var(--muted)}
+.kpi b{font:700 20px var(--display);color:var(--fg);margin-right:5px;font-variant-numeric:tabular-nums}
+.kpi .kg b{color:var(--high)}
+.pipe-wrap{overflow-x:auto;padding:12px 16px 4px}
+.pipe{display:flex;min-width:max-content}
+.pipe button{flex:1 1 auto;justify-content:center}
+.pipe button{--c:var(--accent);position:relative;display:flex;align-items:center;gap:6px;border:0;border-radius:0;background:var(--card);
+  padding:9px 16px 9px 22px;margin-left:-8px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);
+  border-top:3px solid var(--c);font:600 12.5px var(--display);color:var(--fg);cursor:pointer;transition:background .15s}
+.pipe button:first-child{margin-left:0;padding-left:14px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
+.pipe button:hover{background:var(--chip)}
+.pipe button[aria-current="true"]{background:var(--c);color:var(--panel)}
+.pipe button[aria-current="true"] .pn{background:var(--panel);color:var(--c)}
+.pipe button.tool{margin-left:10px;clip-path:none;padding-left:12px;border-radius:4px}
+.pn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:var(--panel);font:700 12px var(--display)}
+.pg{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--high);color:var(--panel);font:700 11px var(--mono)}
+.tnote{font-size:13px;color:var(--muted)}
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding:16px}
+.tgrp{border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;background:var(--card);min-width:0}
+.tgrp h3{margin:0;font:600 14px var(--display);display:flex;align-items:center;gap:8px}
+.tgrp h3 .pn{flex:0 0 auto}
+.tbtn{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:8px 10px;font:500 13px var(--body);color:var(--fg);cursor:pointer}
+.tbtn:hover{border-color:var(--brand)}
+.tbtn .ext{flex:0 0 auto;font:700 10px var(--mono);color:var(--on-brand);background:var(--brand);border-radius:3px;padding:3px 5px}
+.tbtn .nm{min-width:0}
+.tbtn .ar{margin-left:auto;color:var(--brand);font-weight:700}
+aside .tbtn{margin-top:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.sim-body{padding:14px 16px 16px}
+.sim-intro{margin:0 0 14px;color:var(--muted);max-width:90ch}
+.sim-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.sim-card{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:10px 14px 14px;margin:0;min-width:0}
+.sim-card legend{font:600 14px var(--display);padding:0 6px;color:var(--brand)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.fgrid label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted)}
+.sim-body input[type=number],.sim-body input[type=text],.sim-body select,.sim-body textarea{font:500 14px var(--body);color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px 8px;width:100%;min-width:0}
+.sim-body input:focus-visible,.sim-body select:focus-visible,.sim-body textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.hint{font-size:12px;color:var(--muted);margin:8px 0 0}
+.sim-card>legend{float:left;width:100%;padding:0;margin:0 0 8px}
+.sim-card>legend+*{clear:both}
+.sim-legal h4{margin:0 0 6px;font:600 14px var(--display);color:var(--brand)}
+.sim-legal ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:13px}
+.sim-legal li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:4px}
+.sim-legal .verdict{margin-top:10px;padding:8px 10px;border-radius:4px;font-weight:600;font-size:13px}
+.v-ok{background:var(--chip);color:var(--brand)}
+.v-permit{background:#fff1e6;color:var(--accent-ink)}
+:root[data-theme="dark"] .v-permit{background:#3a2414}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .v-permit{background:#3a2414}}
+.sim-h{font:600 15px var(--display);margin:18px 0 8px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+.sim-tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:600px}
+.sim-tbl th{background:var(--chip);text-align:left;font:600 12px var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:8px;color:var(--muted)}
+.sim-tbl td{border-top:1px solid var(--line);padding:6px 8px;vertical-align:middle}
+.sim-tbl td:nth-child(1){width:84px}.sim-tbl td:nth-child(3){width:210px}.sim-tbl td:nth-child(4){width:120px}.sim-tbl td:nth-child(6){width:40px}
+.sim-tbl .unit{display:flex;align-items:center;gap:4px}.sim-tbl .unit span{font-size:12px;color:var(--muted)}
+.res{display:flex;flex-direction:column;gap:2px}
+.tag{display:inline-block;align-self:flex-start;font:700 11px var(--mono);letter-spacing:.05em;padding:2px 7px;border-radius:3px}
+.t-ok{background:var(--chip);color:var(--brand)}
+.t-tight{background:#fff1e6;color:var(--accent-ink)}
+.t-block{background:var(--high-bg);color:var(--high)}
+.t-check{background:var(--card);color:var(--muted);border:1px solid var(--line)}
+.res small{color:var(--muted);font-size:12px}
+.del{padding:4px 8px;line-height:1}
+.sim-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;margin-top:10px}
+.paste{flex:1 1 300px}.paste summary{cursor:pointer;font-size:13px;color:var(--brand);font-weight:600;padding:6px 0}
+.paste textarea{margin:6px 0}
+.sim-sum{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.sim-sum .k{border:1px solid var(--line);border-radius:6px;padding:8px 14px;background:var(--card);font-size:13px;color:var(--muted)}
+.sim-sum .k b{display:block;font:700 22px var(--display);color:var(--fg)}
+.sim-sum .k.bad b{color:var(--high)}.sim-sum .k.warn b{color:var(--accent-ink)}.sim-sum .k.good b{color:var(--brand)}
+.sim-sum .go{flex:1 1 260px;border-radius:6px;padding:10px 14px;font-weight:600;display:flex;align-items:center}
+.strip{position:relative;height:46px;margin-top:14px;border-top:3px solid var(--line)}
+.strip i{position:absolute;top:-9px;width:14px;height:14px;border-radius:50%;transform:translateX(-50%);border:2px solid var(--panel)}
+.strip span{position:absolute;top:10px;font:11px var(--mono);color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:700px){
+.tbl-wrap{overflow:visible}
+.sim-tbl,.sim-tbl tbody{display:block;min-width:0}
+.sim-tbl thead{display:none}
+.sim-tbl tr{display:grid;grid-template-columns:76px 1fr 38px;grid-template-areas:"km loc del" "type type lim" "res res res";gap:6px;padding:10px;border-top:1px solid var(--line)}
+.sim-tbl tr:first-child{border-top:0}
+.sim-tbl td{border:0;padding:0;width:auto!important;min-width:0}
+.sim-tbl td:nth-child(1){grid-area:km}.sim-tbl td:nth-child(2){grid-area:loc}.sim-tbl td:nth-child(3){grid-area:type}.sim-tbl td:nth-child(4){grid-area:lim;width:auto}.sim-tbl td:nth-child(5){grid-area:res}.sim-tbl td:nth-child(6){grid-area:del}
+.sim-tbl tr{grid-template-columns:76px 1fr 96px}
+.sim-tbl tr{grid-template-areas:"km loc loc" "type type lim" "res res del"}
+}
+/* simulator v2 */
+.sim-body input,.sim-body select,.sim-body textarea{box-sizing:border-box}
+.sim-route{margin-bottom:14px}
+.fgrid{align-items:stretch}
+.fgrid label{justify-content:space-between}
+.fgrid-route{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:12px}
+.stop-list{border:1px solid var(--line);border-radius:5px;background:var(--panel);padding:10px 12px;min-width:0}
+.stop-list h4{margin:0 0 8px;font:600 13.5px var(--display);display:flex;align-items:center;gap:8px}
+.stop-head,.stop-row{display:grid;grid-template-columns:minmax(0,1fr) 90px 34px;gap:8px;align-items:center}
+.stop-head{font:600 11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding-bottom:4px}
+.stop-row{margin-bottom:6px}
+.stop-row .del{padding:4px 0;width:34px}
+.add-stop{margin-top:2px}
+.empty-note{font-size:12.5px;color:var(--muted);margin:0 0 6px}
+.mk{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:3px;font:700 11px var(--mono);font-style:normal;color:#fff;flex:0 0 auto}
+.mk-rest{background:var(--c-blue)}
+.mk-park{background:var(--c-amber)}
+.mk-end{width:14px;height:14px;border-radius:50%;background:var(--panel);border:4px solid var(--fg)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%}
+.sim-tbl{table-layout:fixed}
+.sim-tbl col.c-km{width:96px}.sim-tbl col.c-type{width:220px}.sim-tbl col.c-lim{width:120px}.sim-tbl col.c-res{width:auto}.sim-tbl col.c-del{width:48px}.sim-tbl col.c-loc{width:24%}
+.sim-tbl td:nth-child(n){width:auto}
+.sim-tbl th:last-child,.sim-tbl td:last-child{text-align:center}
+.sim-tbl .unit input{flex:1 1 auto}
+.rc-head{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;margin-bottom:6px;font-size:13px;color:var(--muted)}
+.rc-head b{font:700 18px var(--display);color:var(--fg)}
+.rc-legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.rc-legend span{display:inline-flex;align-items:center;gap:6px}
+.rc-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:14px;align-items:start}
+@media (max-width:980px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
+.rc-chart,.rc-map{border:1px solid var(--line);border-radius:6px;background:var(--card);min-width:0;margin:0}
+.rc-chart{padding:8px 6px}
+.rc-chart svg,.rc-map svg{display:block;width:100%;height:auto}
+.rc-map figcaption{font-size:12px;color:var(--muted);padding:0 12px 10px}
+.rc-chart .km{font:700 11.5px var(--mono)}
+.rc-chart .nm{font-size:10.5px;fill:var(--muted)}
+.rc-chart .rowlbl{font:600 10.5px var(--mono);fill:var(--muted)}
+.map-land{fill:var(--panel);stroke:var(--line);stroke-width:.8}
+.map-sea{fill:color-mix(in srgb,var(--c-blue) 16%,var(--panel))}
+.map-ctry{font:600 10px var(--body);fill:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.map-route{fill:none;stroke:var(--accent);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.map-lbl{font:600 11px var(--body);paint-order:stroke;stroke:var(--card);stroke-width:3px}
+.map-km{font:500 10px var(--mono);fill:var(--muted);paint-order:stroke;stroke:var(--card);stroke-width:3px}
+@media (max-width:700px){
+.sim-tbl col{width:auto!important}
+}
+.rmore{all:unset;cursor:pointer;color:var(--brand);font-weight:600;font-size:13.5px;margin-top:4px;display:inline-block}.rmore:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}header .sub b{color:var(--fg)}
+</style><style>
+.intro p{margin:0 0 10px;line-height:1.6;max-width:980px}
+.hid{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.hid span{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.why div{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:0;background:var(--card);padding:10px 14px}
+.why b{display:block;font-family:var(--display);font-size:15px;margin-bottom:2px}
+.why span{font-size:13px;color:var(--muted)}
+.ruletree{display:flex;flex-direction:column;align-items:center;margin:8px 0 4px}
+.rt-root{border:2px solid var(--brand);background:var(--brand);color:var(--on-brand);border-radius:8px;padding:10px 22px;text-align:center}
+.rt-root b{font-family:var(--display);font-size:17px;display:block}.rt-root small{font-size:12px;opacity:.9}
+.rt-stem{width:2px;height:18px;background:var(--line)}
+.rt-kids{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:100%;border-top:2px solid var(--line);padding-top:16px;position:relative}
+.rt-kid{border:1.6px solid var(--line);border-radius:8px;background:var(--panel);padding:10px 12px;position:relative}
+.rt-kid:before{content:"";position:absolute;top:-18px;left:50%;width:2px;height:16px;background:var(--line)}
+.rt-kid.on{border-color:var(--brand)}
+.rt-kid .m{font:600 10.5px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.rt-kid b{display:block;font-family:var(--display);font-size:15px;margin:2px 0}
+.rt-kid span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block}
+.keymsg{margin:14px 0 0;padding:10px 14px;background:var(--chip);border-radius:6px;font-size:14px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:0;margin:8px 0}
+.fbox{border:1.6px solid var(--line);border-radius:8px;background:var(--panel);padding:10px 16px;text-align:center;min-width:260px}
+.fbox b{display:block;font-family:var(--display);font-size:15px}.fbox span{font-size:12.5px;color:var(--muted)}
+.fbox .n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--s1);color:var(--panel);font:700 12px var(--display);align-items:center;justify-content:center;margin-right:6px;vertical-align:1px}
+.farr{width:2px;height:22px;background:var(--line);position:relative}
+.farr:after{content:"";position:absolute;bottom:-1px;left:-4px;border:5px solid transparent;border-top-color:var(--line)}
+.fsplit{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:min(640px,100%);border-top:2px solid var(--line);padding-top:0}
+.fcol{display:flex;flex-direction:column;align-items:center}
+.fcol .farr{height:18px}
+.fbox.air{border-color:var(--c-blue)}.fbox.air .n{background:var(--c-blue)}
+.fbox.sea{border-color:var(--c-amber)}.fbox.sea .n{background:var(--c-amber)}
+.fbox.end{border-color:var(--brand);border-width:2px}.fbox.end .n{background:var(--brand)}
+.fbox.go{border-color:var(--accent)}
+.soon{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--brand);font:600 11px var(--mono);letter-spacing:.04em;vertical-align:2px}
+.refs{margin:0;padding-left:18px;line-height:1.8;font-size:14px}
+@media(max-width:860px){.rt-kids{grid-template-columns:1fr 1fr}.rt-kid:before{display:none}.why{grid-template-columns:1fr}}
+</style>
+<style>
+:root{--mm-paper:#f4f9f6;--mm-grid:#dbe9e0;--mm-grid2:#c4d9cb;--mm-gnd:#d6e2d1;--mm-road:#aebbb1;--mm-water:#cde3ea;--mm-steel:#e9f0eb;--mm-steel2:#b9c8bd;--mm-tyre:#3b4a40;--mm-deck:#6c8873;--mm-deck2:#557060;--mm-wood:#c9a46a;--mm-conc:#cdd3cb;--mm-hill:#d3e1d3;--mm-ink:#2f5a3f;--mm-glass:#bfdbe6;--mm-skin:#e2bf98}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mm-paper:#0f2318;--mm-grid:#183324;--mm-grid2:#21402d;--mm-gnd:#1b3324;--mm-road:#3a5042;--mm-water:#1d3a44;--mm-steel:#d5dfd7;--mm-steel2:#93a698;--mm-tyre:#26362c;--mm-deck:#5d7a66;--mm-deck2:#4a6453;--mm-wood:#9c7c4c;--mm-conc:#46574b;--mm-hill:#173022;--mm-ink:#a9c4b0;--mm-glass:#4f7f90;--mm-skin:#d9b48c}}
+:root[data-theme="dark"]{--mm-paper:#0f2318;--mm-grid:#183324;--mm-grid2:#21402d;--mm-gnd:#1b3324;--mm-road:#3a5042;--mm-water:#1d3a44;--mm-steel:#d5dfd7;--mm-steel2:#93a698;--mm-tyre:#26362c;--mm-deck:#5d7a66;--mm-deck2:#4a6453;--mm-wood:#9c7c4c;--mm-conc:#46574b;--mm-hill:#173022;--mm-ink:#a9c4b0;--mm-glass:#4f7f90;--mm-skin:#d9b48c}
+#mm .mm-body{padding:12px 16px 16px;display:flex;flex-direction:column;gap:10px}
+#mm.folded .mm-body,#mm.folded .phead .tools{display:none}
+#mm select{font:500 13px var(--body);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:5px 8px}
+#mm .mm-steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+#mm .mm-st{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 6px;font:600 12px var(--display);min-width:0}
+#mm .mm-st .mm-fill{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--brand)}
+#mm .mm-st[aria-current="true"]{border-color:var(--brand);color:var(--brand)}
+#mm .mm-st .mm-n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--chip);color:var(--fg);font:700 11.5px var(--display);flex:0 0 auto}
+#mm .mm-st[aria-current="true"] .mm-n{background:var(--brand);color:var(--on-brand)}
+#mm .mm-st .mm-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mm .mm-view{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--mm-paper);min-width:0}
+#mm svg{display:block;width:100%;height:auto}
+#mm .mm-data{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}
+#mm .mm-data div{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:4px;background:var(--card);padding:5px 9px;min-width:0}
+#mm .mm-data span{display:block;font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+#mm .mm-data b{display:block;font:600 13.5px var(--body);color:var(--fg);font-variant-numeric:tabular-nums}
+#mm .mm-cap p{margin:0}
+#mm .mm-x{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:6px;background:var(--card);padding:10px 14px}#mm .mm-x h4{margin:0 0 6px;font:700 13px var(--display);color:var(--fg);letter-spacing:.02em}#mm .mm-x ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:13.5px}#mm .mm-x li{display:flex;gap:8px;align-items:baseline}#mm .mm-x .ck{color:var(--brand);font-weight:700;width:1em;flex:0 0 1em;opacity:0}
+#mm .mm-pc{border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:6px;background:var(--card);padding:10px 14px 12px}
+#mm .mm-pc-h{font:700 15px var(--display);color:var(--fg)}
+#mm .mm-pc-h b{color:var(--brand)}
+#mm .mm-pc-o{font-style:italic;color:var(--muted);font-size:14px;margin:3px 0 9px!important;max-width:110ch}
+#mm .mm-pc-s{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
+#mm .mm-pc-s li{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--line);border-radius:4px;padding:6px 9px;font-size:13.5px;line-height:1.35;color:var(--fg);min-width:0}
+#mm .mm-pc-s .n{flex:0 0 auto;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--chip);font:700 11.5px var(--display);color:var(--fg)}
+#mm .mm-pc-s li.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#mm .mm-pc-s li.on .n{background:var(--accent);color:#ffffff}
+#mm .mm-pc-s li.done .n{background:var(--brand);color:var(--on-brand)}
+#mm .mm-ex{margin-top:8px}
+#mm .mm-ex summary{cursor:pointer;font:600 13px var(--display);color:var(--brand);padding:4px 0;width:max-content;max-width:100%}
+#mm .mm-ex .mm-data{margin-top:6px}
+#mm .mm-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#mm .mm-links button{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:5px 10px}
+#mm .mm-links .ext{font:700 10px var(--mono);color:var(--on-brand);background:var(--brand);border-radius:3px;padding:2px 5px}
+#mm .mm-links .mm-sg{border-color:var(--brand);color:var(--brand);font-weight:600}
+#mm .mm-msg{font-size:12.5px;color:var(--muted);min-height:1em;margin-top:4px}
+@media (max-width:760px){#mm .mm-st .mm-nm{display:none}#mm .mm-st{padding:6px 2px}#mm .mm-data{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* drawing */
+#mm svg text{font-family:var(--mono)}
+#mm svg text.k-sans{font-family:var(--body)}#mm svg text.k-cond{font-family:var(--display)}
+#mm svg path,#mm svg rect,#mm svg line,#mm svg circle,#mm svg polygon,#mm svg polyline{vector-effect:non-scaling-stroke}
+#mm .k-paper{fill:var(--mm-paper)}#mm .k-gnd{fill:var(--mm-gnd)}#mm .k-road{fill:var(--mm-road)}#mm .k-water{fill:var(--mm-water)}#mm .k-hill{fill:var(--mm-hill)}
+#mm .k-steel{fill:var(--mm-steel)}#mm .k-steel2{fill:var(--mm-steel2)}#mm .k-tyre{fill:var(--mm-tyre)}#mm .k-deck{fill:var(--mm-deck)}#mm .k-deck2{fill:var(--mm-deck2)}
+#mm .k-wood{fill:var(--mm-wood)}#mm .k-conc{fill:var(--mm-conc)}#mm .k-glass{fill:var(--mm-glass)}#mm .k-skin{fill:var(--mm-skin)}#mm .k-white{fill:#ffffff}
+#mm .k-brand{fill:var(--brand)}#mm .k-acc{fill:var(--accent)}#mm .k-amber{fill:var(--c-amber)}#mm .k-pn{fill:var(--panel)}
+#mm .k-ln{stroke:var(--mm-ink);stroke-width:1.6;stroke-linejoin:round}#mm .k-ln1{stroke:var(--mm-ink);stroke-width:1}
+#mm .k-cl{stroke:var(--mm-ink);stroke-width:1;stroke-dasharray:14 4 3 4;fill:none;opacity:.7}
+#mm .k-dim{stroke:var(--mm-ink);stroke-width:1;fill:none}
+#mm .k-dimt{font-size:13px;fill:var(--mm-ink)}
+#mm .k-leg{stroke:var(--mm-ink);stroke-width:4;stroke-linecap:round}
+#mm .k-wire{stroke:var(--mm-ink);stroke-width:2}
+#mm .k-sling{stroke:var(--c-amber);stroke-width:3;stroke-linecap:round}
+#mm .k-boom{stroke:var(--c-amber);stroke-width:12;stroke-linecap:round}#mm .k-boom3{stroke:var(--c-amber);stroke-width:7;stroke-linecap:round;filter:brightness(.92)}#mm .k-boom2{stroke:var(--mm-ink);stroke-width:1.2;stroke-dasharray:10 8}
+#mm .k-ls{stroke:var(--mm-ink);stroke-width:3;stroke-dasharray:6 3;fill:none}
+#mm .k-cs{stroke:var(--brand);stroke-width:3;stroke-dasharray:6 3;fill:none}
+#mm .k-vl{stroke:#d63b2f;stroke-width:4;stroke-linecap:butt;fill:none}
+#mm .k-hot{stroke:var(--accent)!important;stroke-width:6px!important}
+#mm .k-wave{fill:none;stroke:var(--panel);stroke-width:3;opacity:.7}
+#mm .k-pill{fill:var(--panel);stroke:var(--brand);stroke-width:1.6}
+#mm .k-card{fill:var(--panel);stroke:var(--line);stroke-width:1.5}
+#mm .k-dash{stroke:var(--accent);stroke-width:2.5;stroke-dasharray:7 5;fill:none}
+#mm .k-mt{fill:var(--muted)}#mm .k-ink{fill:var(--mm-ink)}#mm .k-fg{fill:var(--fg)}
+#mm .k-ghost{fill:var(--accent);fill-opacity:.05;stroke:var(--accent);stroke-opacity:.35;stroke-width:1}
+#mm .k-cline{fill:none;stroke:#ffffff;stroke-width:3;stroke-dasharray:18 14;opacity:.8}
+#mm .lb1{fill:var(--c-blue);animation:mmb 1s steps(2,jump-none) infinite}#mm .lb2{fill:var(--accent);animation:mmb 1s steps(2,jump-none) infinite reverse}
+#mm svg.mm-paused .lb1,#mm svg.mm-paused .lb2{animation-play-state:paused}
+@keyframes mmb{from{opacity:1}to{opacity:.15}}
+@media (prefers-reduced-motion:reduce){#mm .lb1,#mm .lb2{animation:none}}
+</style>
+<style>
+.tagrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px}.tagrow .tag{margin:0}
+.hstart{flex:0 0 auto;font:700 14px var(--body);background:var(--brand);color:var(--on-brand);border:1px solid var(--brand);border-radius:6px;padding:8px 14px;text-decoration:none;white-space:nowrap;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.hstart{position:relative;box-shadow:0 0 0 3px var(--accent);animation:hpulse 2.4s ease-in-out infinite}.hstart:hover{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent)}
+.newb{display:inline-block;font:700 10.5px var(--mono);letter-spacing:.06em;background:var(--accent);color:#fff;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:2px}
+.hstart .newb{margin-left:8px;background:#fff;color:var(--accent-ink)}
+@keyframes hpulse{0%,100%{box-shadow:0 0 0 3px var(--accent)}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 35%,transparent)}}
+@media(prefers-reduced-motion:reduce){.hstart{animation:none}}
+
+@media print{.hstart{display:none}}
+#tr-panel{border:2px solid var(--accent)}#tr-panel.folded .trp,#ab-panel.folded .abg,#rx-panel.folded .rxb{display:none}#tr-panel .trgo{display:inline-block;font:600 13px var(--body);background:var(--brand);color:var(--on-brand);border:1px solid var(--brand);border-radius:4px;padding:6px 12px;text-decoration:none}
+#tr-panel .trgo:hover{border-color:var(--accent)}
+#tr-panel .trp{padding:14px 16px;display:grid;gap:10px}
+#tr-panel .trp-l{margin:0;max-width:110ch}
+#tr-panel .trp-m{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;counter-reset:m}
+#tr-panel .trp-m li{counter-increment:m;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:4px;background:var(--card);padding:6px 10px;font-size:13.5px}
+#tr-panel .trp-g{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+#tr-panel .trgo.big{font-size:14px;padding:8px 16px}
+#tr-panel .trp-pr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13.5px;color:var(--muted)}
+#tr-panel .trp-pr b{font:700 15px var(--display);color:var(--brand)}
+#tr-panel .trp-bar{width:160px;height:9px;border-radius:5px;background:var(--chip);border:1px solid var(--line);overflow:hidden}
+#tr-panel .trp-bar i{display:block;height:100%;background:var(--brand)}
+#tr-panel .trp-m li.ps{border-left-color:var(--accent);background:var(--chip)}
+#tr-panel .trp-m li.ps::after{content:" ✓";color:var(--brand);font-weight:700}
+#tr-panel .trp-m li::before{content:counter(m) "  ";font:700 12px var(--mono);color:var(--accent-ink)}
+</style>
+<style>
+.rwho{margin:6px 16px 0;font-size:12.5px;color:var(--muted)}.rwho a{color:var(--brand);font-weight:600}
+#ab-panel .abg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px 24px;padding:14px 16px}
+#ab-panel h3{margin:0 0 6px;font:600 14px var(--display);color:var(--brand)}
+#ab-panel table{border-collapse:collapse;width:100%;font-size:13.5px}
+#ab-panel th,#ab-panel td{text-align:left;vertical-align:top;padding:5px 8px;border-bottom:1px solid var(--line)}
+#ab-panel th{white-space:nowrap;font-weight:700;color:var(--fg);width:1%}
+@media(max-width:560px){#ab-panel th{white-space:normal}}
+</style>
+<style>
+:root{--s9:#5f7466}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--s9:#9bb8a2}}
+:root[data-theme="dark"]{--s9:#9bb8a2}
+.intro{padding-bottom:14px}
+.intro>p,.intro>.hid,.intro>.why,.intro>.ruletree,.intro>.flow,.intro>.refs{margin-left:16px;margin-right:16px}
+.intro>.refs{padding-left:34px}
+.intro>p:first-of-type{margin-top:12px}
+
+.hstart .newb{margin-left:6px}
+</style>
+<style>
+.wz-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 16px 12px;font-size:13px}
+.wz-crumbs button{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:6px 12px;font:500 13px var(--body);cursor:pointer;min-height:34px}
+.wz-crumbs button[aria-current="step"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.wz-crumbs button:disabled{opacity:.45;cursor:default}
+.wz-crumbs .sep{color:var(--muted)}
+.wz-body{margin:0 16px}
+.wz-q{font:600 17px var(--display);margin:4px 0 10px}
+.wz-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.wz-t{display:flex;align-items:center;gap:10px;text-align:left;border:1.6px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);padding:10px 12px;min-height:56px;cursor:pointer;font:inherit}
+.wz-t:hover,.wz-t:focus-visible{border-color:var(--accent);outline:none}
+.wz-t .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--s1);color:var(--panel);display:inline-flex;align-items:center;justify-content:center;font:700 14px var(--display)}
+.wz-t b{display:block;font:600 14.5px var(--display)}.wz-t small{display:block;font-size:12px;color:var(--muted);line-height:1.35}
+.wz-grp{margin:14px 0 6px;font:600 11px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.wz-t.k-div{border-left:5px solid var(--brand)}.wz-t.k-cat{border-left:5px solid var(--c-blue)}.wz-t.k-type{border-left:5px solid var(--c-amber)}
+.wz-t.sub{margin-left:18px}
+.pgc{display:inline-block;margin-left:6px;padding:0 5px;border:1.2px solid var(--c-amber);border-radius:3px;font:600 10.5px var(--mono);color:var(--fg);vertical-align:1px}
+.wz-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wz-modes .wz-t{flex-direction:column;align-items:flex-start;min-height:90px}
+.wz-res{display:grid;gap:14px}
+.wz-res.two{grid-template-columns:1fr 1fr}
+.rc{border:1.6px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden}
+.rc h3{margin:0;padding:10px 14px;font:600 16px var(--display);color:var(--on-brand);background:var(--brand)}
+.rc.air h3{background:var(--c-blue)}.rc.sea h3{background:var(--c-amber);color:#2b1a00}
+.rc .st{padding:10px 14px;border-bottom:1px solid var(--grid);font-size:14px}
+.rc .st b{font-family:var(--display)}
+.rc .st.no{background:var(--high-bg);color:var(--high)}
+.rc section{padding:10px 14px;border-bottom:1px solid var(--grid)}
+.rc section:last-child{border-bottom:0}
+.rc h4{margin:0 0 6px;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rc ul{margin:0;padding-left:18px;line-height:1.55;font-size:14px}
+.rc li.flag{color:var(--high);font-weight:600}
+.wz-head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin:0 0 12px}
+.wz-head b{font:700 20px var(--display)}
+.wz-head span{color:var(--muted);font-size:13px}
+.wz-acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;align-items:center}
+.wz-acts button{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:600 13px var(--body);cursor:pointer}
+.wz-acts button.pri{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.wz-msg{font-size:13px;color:var(--muted)}
+.wz-note{margin:12px 0 0;padding:10px 14px;background:var(--chip);border-radius:6px;font-size:13px}
+@media(max-width:760px){.wz-res.two{grid-template-columns:1fr}.wz-modes{grid-template-columns:1fr}.wz-tiles{grid-template-columns:1fr}}
+@media print{header,.main>section:not(#path),footer,#path .phead .tools,.wz-crumbs,.wz-acts,#path>p{display:none!important}}
+</style>
+<style>
+.wz-qf{border:0;margin:0 0 14px;padding:0}
+.wz-qf legend{font:600 15px var(--display);margin-bottom:6px;padding:0}
+.wz-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.wz-o{text-align:left;border:1.6px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);padding:8px 12px;min-height:48px;cursor:pointer;font:inherit}
+.wz-o b{display:block;font:600 14px var(--display)}.wz-o small{display:block;font-size:12px;color:var(--muted);line-height:1.35}
+.wz-o[aria-pressed="true"]{border-color:var(--brand);background:var(--chip);box-shadow:inset 0 0 0 1px var(--brand)}
+.wz-o:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.rc section.wr{background:var(--high-bg)}
+</style>
+<style>
+.wz-un{border:1.6px solid var(--line);border-radius:10px;background:var(--card);padding:12px 14px;margin:0 0 16px}
+.wz-unrow{display:flex;align-items:stretch;max-width:520px}
+.wz-unp{display:flex;align-items:center;padding:0 12px;background:var(--brand);color:var(--on-brand);font:700 15px var(--display);border-radius:6px 0 0 6px}
+.wz-unrow input{flex:1;min-width:0;font:16px var(--body);padding:10px 12px;border:1.6px solid var(--brand);border-left:0;border-radius:0 6px 6px 0;background:var(--panel);color:var(--fg)}
+.wz-unrow input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.wz-unres{display:grid;gap:6px;margin-top:8px;max-width:720px}
+.wz-unh{text-align:left;border:1.4px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);padding:8px 12px;cursor:pointer;font:14px var(--body);min-height:44px}
+.wz-unh:hover,.wz-unh:focus-visible{border-color:var(--accent);outline:none}
+.wz-unh b{font-family:var(--display);margin-right:6px}.wz-unh small{display:block;color:var(--muted);font-size:12px}
+.wz-unhint,.wz-unnone{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+</style>
+<style>
+.wz-link{background:none;border:0;padding:0;color:var(--accent-ink);font:600 12.5px var(--body);text-decoration:underline;cursor:pointer}
+.wz-own{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.wz-look{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+.wz-look a{color:var(--accent-ink);font-weight:600}
+.wz-form{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;max-width:900px}
+.wz-form label{display:flex;flex-direction:column;gap:4px;font:600 13px var(--body)}
+.wz-form label i{font-weight:400;color:var(--muted)}
+.wz-form .wide{grid-column:1/-1}
+.wz-form select,.wz-form label>input{font:16px var(--body);padding:9px 10px;border:1.6px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);min-height:44px}
+.wz-form .wz-unrow input{font-weight:400}
+.wz-err{color:var(--high);font:600 12.5px var(--body);min-height:0}
+.wz-sub{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--brand);color:var(--on-brand);font:600 14px var(--body);cursor:pointer}
+.rc section.ent{background:var(--chip)}
+</style>
+<style>
+.rolegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:8px 16px 14px}
+.rcard{border:1.6px solid var(--line);border-top:4px solid var(--brand);border-radius:8px;background:var(--panel);padding:10px 12px}
+.rcard b{font:600 15px var(--display)}.rcard ul{margin:6px 0 0;padding-left:18px;font-size:13.5px;line-height:1.55}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:0 16px}
+.checks>div{border:1px solid var(--grid);border-radius:8px;padding:10px 14px;background:var(--card)}
+.checks .wide{grid-column:1/-1;border-color:var(--c-amber)}
+.checks h3{margin:0 0 4px;font:600 15px var(--display)}.checks p{margin:0;font-size:14px;line-height:1.55}
+</style>
+<style>
+:root{--bg:#f6f4ef;--panel:#ffffff;--card:#faf8f4;--fg:#12233a;--muted:#55657a;--line:#cfd5dd;--grid:#e6e9ee;--brand:#13325b;--on-brand:#ffffff;--accent:#c8102e;--accent-ink:#a50d26;--steel:#13325b;--high:#a8201a;--high-bg:#fbeaea;--chip:#e7edf6;--s1:#5a6b82;--s2:#5a6b82;--s3:#5a6b82;--s4:#5a6b82;--s5:#5a6b82;--s6:#5a6b82;--s7:#5a6b82;--s8:#5a6b82;--s9:#5a6b82;--c-blue:#3f7cb8;--c-amber:#e0a400}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1626;--panel:#111f33;--card:#16273f;--fg:#e8eef6;--muted:#9fb0c6;--line:#2a3d58;--grid:#1b2c44;--brand:#7fa6d6;--on-brand:#0b1626;--accent:#e23a50;--accent-ink:#ff8a98;--steel:#7fa6d6;--high:#ff8a80;--high-bg:#3a1a1e;--chip:#1d3150;--s1:#9fb0c6;--s2:#9fb0c6;--s3:#9fb0c6;--s4:#9fb0c6;--s5:#9fb0c6;--s6:#9fb0c6;--s7:#9fb0c6;--s8:#9fb0c6;--s9:#9fb0c6;--c-blue:#6fa8e0;--c-amber:#f0c24a}}
+:root[data-theme="dark"]{--bg:#0b1626;--panel:#111f33;--card:#16273f;--fg:#e8eef6;--muted:#9fb0c6;--line:#2a3d58;--grid:#1b2c44;--brand:#7fa6d6;--on-brand:#0b1626;--accent:#e23a50;--accent-ink:#ff8a98;--steel:#7fa6d6;--high:#ff8a80;--high-bg:#3a1a1e;--chip:#1d3150;--s1:#9fb0c6;--s2:#9fb0c6;--s3:#9fb0c6;--s4:#9fb0c6;--s5:#9fb0c6;--s6:#9fb0c6;--s7:#9fb0c6;--s8:#9fb0c6;--s9:#9fb0c6;--c-blue:#6fa8e0;--c-amber:#f0c24a}
+.rc.sea h3{color:#241a00}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+.fsec .phead .tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fpill{font:600 11.5px var(--mono);padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--brand)}
+.ftog{min-height:36px;padding:0 14px;border:1.5px solid var(--brand);border-radius:6px;background:var(--panel);color:var(--brand);font:600 13px var(--body);cursor:pointer}
+.ftog[aria-expanded="true"]{background:var(--brand);color:var(--on-brand)}
+.fsec .fbody{padding-bottom:4px}
+.chain{display:flex;align-items:stretch;gap:4px;margin:6px 16px 0;flex-wrap:wrap}
+.cst{flex:1 1 120px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 8px;border:1.6px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:600 13.5px var(--display);cursor:pointer;min-height:72px}
+.cst i{font-size:24px;color:var(--brand)}
+.cst:hover{border-color:var(--accent)}
+.cst[aria-selected="true"]{border-color:var(--brand);background:var(--chip);box-shadow:inset 0 -3px 0 var(--accent)}
+.car{align-self:center;color:var(--accent);font-size:20px;font-weight:700}
+.rdet{margin:10px 16px 4px;padding:12px 16px;border-left:4px solid var(--brand);border-radius:0;background:var(--card)}
+.rdet b{font:600 15px var(--display)}.rdet ul{margin:6px 0 0;padding-left:18px;line-height:1.6;font-size:14px}
+.chk3{margin:16px 16px 8px;font:600 16px var(--display)}
+.ctiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin:0 16px}
+.ctl{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 12px;min-height:52px;border:1.4px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font:600 13.5px var(--body);cursor:pointer}
+.ctl i{font-size:22px;color:var(--accent);flex:none}
+.ctl:hover{border-color:var(--accent)}
+.ctl[aria-expanded="true"]{border-color:var(--brand);background:var(--chip)}
+.ctl.om{grid-column:1/-1;border-color:var(--c-amber)}
+.ctl.om i{color:var(--c-amber)}
+.cdet{margin:10px 16px 0;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px;line-height:1.6}
+.cdet b{display:block;font:600 15px var(--display);margin-bottom:2px}
+@media(max-width:640px){.car{display:none}.cst{flex-basis:30%}}
+</style>
+<style>
+.intro .fbody>p,.intro .fbody>.hid,.intro .fbody>.why,.intro .fbody>.ruletree,.intro .fbody>.refs,.intro .fbody>.wz-crumbs{margin-left:16px;margin-right:16px}
+.intro .fbody>p:first-child{margin-top:12px}
+.intro.fsec{padding-bottom:0}.intro.fsec .fbody{padding-bottom:14px}
+@media(max-width:640px){.ctiles{grid-template-columns:1fr 1fr}.ctl{font-size:12.5px}}
+</style>
+<style>
+.bic{flex:none;width:48px;height:48px}
+.bic .ib{fill:none;stroke:var(--brand);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bic .ib.fp,.bic .fp{fill:var(--panel)}.bic .ib.fk,.bic .fk{fill:#d9c7a3}.bic .ib.fc,.bic .fc{fill:var(--chip)}.bic .fa{fill:var(--c-amber)}.bic .fb{fill:var(--brand)}.bic .fr{fill:var(--accent)}
+.bic .ib.fa{fill:var(--c-amber)}
+.bic .sr{stroke:var(--accent);stroke-width:2;fill:var(--chip);stroke-linecap:round}.bic line.sr,.bic path.sr{fill:none}.bic .fp.sr{fill:var(--panel)}
+.bic .sm{stroke:var(--muted);stroke-width:1.6;fill:none}.bic .thin{stroke-width:1.4}
+.bic .w2{stroke-width:2}.bic .w22{stroke-width:2.2}.bic .w25{stroke-width:2.5}.bic .w3{stroke-width:3}
+.bic .iw{fill:none;stroke:var(--on-brand);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bic text{font:700 7px Arial,sans-serif}.bic .tx{fill:var(--fg)}.bic .tw{fill:#fff}.bic .tr{fill:var(--accent);font-size:8px}.bic .ts{fill:var(--brand);font-size:6px}
+.rdet ul.bl{list-style:none;padding:0;margin:8px 0 0}
+.rdet ul.bl li{display:flex;align-items:center;gap:14px;padding:7px 0;border-top:1px solid var(--grid)}
+.rdet ul.bl li:first-child{border-top:0}
+</style>
+<style>
+.lgwrap{margin:0 16px}
+.lgwrap .lg-cls,.lgwrap .lg-mo{display:grid;grid-template-columns:170px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--grid)}
+.lgwrap .lg-ch{font:600 15px var(--display);display:flex;align-items:center;gap:8px}
+.lgwrap .lg-n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand);color:var(--panel);display:inline-flex;align-items:center;justify-content:center;font:700 13px var(--display)}
+.lgwrap .lg-mh{font:600 15px var(--display);color:var(--accent)}
+.lgwrap .lg-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.lgwrap .lg-card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.lgwrap .lg-card svg{width:70px;height:70px}.lgwrap .mk-card svg{width:84px;height:70px}
+.lgwrap .lg-card b{font:600 12.5px var(--display);line-height:1.25}
+.plink{color:var(--accent-ink);font-weight:600}
+.lgnote{font-size:12.5px;color:var(--muted)}
+.foldbar{display:flex;justify-content:flex-end;margin:0 0 8px}
+.foldbar button{min-height:38px;padding:0 14px;border:1.5px solid var(--brand);border-radius:6px;background:var(--panel);color:var(--brand);font:600 13px var(--body);cursor:pointer}
+.fsec:has(.fbody[hidden]) .phead .tools>button:not(.ftog){display:none}
+@media(max-width:720px){.lgwrap .lg-cls,.lgwrap .lg-mo{grid-template-columns:1fr}.lgwrap .lg-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<style>.intro .fbody>.refs{padding-left:34px}</style>
+<header>
+  <div class="brand wm"><div class="wm-name">Mohan Ekanathan <span class="wm-pn">CMILT</span></div><div class="wm-role">Logistics &amp; Supply Chain Professional</div><a class="wm-li" href="https://www.linkedin.com/in/mohanekanathan/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <div class="htext">
+    <div class="tagrow"><div class="tag">Dangerous goods · Classify, pack, ship</div><a class="hstart" href="DG_Training_Mohan_Ekanathan.html" target="_blank" rel="noopener">🎓 Awareness training<span class="newb">FREE</span></a></div>
+    <h1>Module Overview: Dangerous Goods (DG) Cargo by Air &amp; Sea</h1>
+    <p class="sub"><b>Built around everyday freight forwarding realities</b>, this module explains what dangerous goods are, who sets the rules for each transport mode, and how the nine UN hazard classes work, from identifying the goods to packing, labelling and documents for air (IATA DGR) and sea (IMDG Code) shipments.</p>
+    <p class="sub more" hidden>It is written for shippers, warehouse teams and freight coordinators who need to recognise DG early, ask the right questions and avoid the common mistakes that lead to rejected, delayed or unsafe shipments.</p>
+    <p class="sub"><b>A learning resource and practical toolkit in one.</b> The module features an interactive Process Tree of the nine classes and an interactive Find your path wizard that leads to a shipment checklist for air, sea or both.</p>
+    <p class="sub more" hidden><b>An awareness guide, not a classification service:</b> the final decision always rests with a trained and certified DG person, the shipper's SDS and the regulations in force.</p>
+    <button type="button" class="rmore" id="rmore" aria-expanded="false">Read more ▸</button>
+  </div>
+</header>
+<div class="main">
+<div class="foldbar"><button type="button" id="foldall" aria-pressed="false">Open all sections</button></div>
+<section class="panel intro fsec" id="what">
+  <div class="phead"><h2>1 · What is DG cargo?</h2><div class="tools"><span class="fpill">Definition</span><span class="fpill">Hidden DG</span><span class="fpill">Why it matters</span><button type="button" class="ftog" aria-expanded="false" aria-controls="what-b">Show ▸</button></div></div>
+  <div class="fbody" id="what-b" hidden>
+  <p><b>Dangerous goods (DG)</b> are articles or substances that can harm people, property or the environment while they are being transported. If an item appears in the dangerous goods list, or meets the test for one of the nine hazard classes, it must be classified, packed, marked, labelled and declared before it moves.</p>
+  <p><b>DG is often hidden in everyday cargo.</b> These items look harmless on a packing list:</p>
+  <div class="hid"><span>Perfume &amp; cosmetics</span><span>Power banks &amp; laptops</span><span>Paint &amp; adhesives</span><span>Aerosol sprays</span><span>Dry ice</span><span>Car parts with airbags</span><span>Lab &amp; medical samples</span><span>Cleaning chemicals</span><span>Fire extinguishers</span><span>Engines with fuel</span></div>
+  <div class="why">
+    <div><b>Safety</b><span>Undeclared DG has caused fires in aircraft holds and on container ships.</span></div>
+    <div><b>Compliance</b><span>Carriers reject shipments and authorities can fine the shipper and the forwarder.</span></div>
+    <div><b>Cost &amp; time</b><span>Re-packing, re-booking, storage and missed vessels or flights.</span></div>
+  </div>
+</div>
+</section>
+
+<section class="panel intro fsec" id="rules">
+  <div class="phead"><h2>2 · Who sets the rules and how DG moves</h2><div class="tools"><span class="fpill">UN → air, sea, road, rail, courier</span><button type="button" class="ftog" aria-expanded="false" aria-controls="rules-b">Show ▸</button></div></div>
+  <div class="fbody" id="rules-b" hidden>
+  <p>One United Nations framework sets the classes, UN numbers and packing groups. Each transport mode then applies its own rulebook on top of it.</p>
+  <div class="ruletree">
+    <div class="rt-root"><b>UN Model Regulations</b><small>"Orange Book" · UNECE · classes, UN numbers, packing groups</small></div>
+    <div class="rt-stem"></div>
+    <div class="rt-kids">
+      <div class="rt-kid on"><div class="m">Air</div><b>ICAO TI · IATA DGR</b><span>ICAO Technical Instructions are the law; the IATA DGR is what airlines apply day to day.</span></div>
+      <div class="rt-kid on"><div class="m">Sea</div><b>IMO IMDG Code</b><span>Mandatory under SOLAS and MARPOL. Adds stowage, segregation and marine pollutants.</span></div>
+      <div class="rt-kid"><div class="m">Road</div><b>ADR &amp; national rules</b><span>ADR in Europe; other countries apply their own road rules for DG.</span></div>
+      <div class="rt-kid"><div class="m">Rail</div><b>RID</b><span>Rail carriage of DG in Europe and partner countries.</span></div>
+      <div class="rt-kid"><div class="m">Courier &amp; post</div><b>Carrier limits</b><span>Express couriers and postal services accept less than the regulations allow.</span></div>
+    </div>
+  </div>
+  <p class="keymsg"><b>Key message:</b> classify once, then follow the rulebook for the mode. The same item can be accepted by sea and forbidden by air. This guide covers <b>air</b> and <b>sea</b>, based on the IATA DGR 67th edition (2026) and IMDG Code amendment 42-24.</p>
+</div>
+</section>
+
+<section class="panel fsec" id="tree">
+    <div class="phead">
+      <h2>3 · Process tree: the 9 classes</h2>
+      <div class="tools">
+<span class="fpill">9 classes</span><span class="fpill">16 divisions</span><span class="fpill">51 types</span>
+        <button id="expand" type="button">Expand all</button>
+        <button id="collapse" type="button">Classes only</button>
+        <button id="fullw" type="button" aria-pressed="true" title="Fill the screen width, or keep a standard width">Full width</button>
+      <button type="button" class="ftog" aria-expanded="false" aria-controls="tree-b">Show ▸</button>
+      </div>
+    </div>
+<div class="fbody" id="tree-b" hidden>
+    <div class="kpi" id="kpi"></div>
+    <div class="roles" role="group" aria-label="Show the rules for a transport mode"><span class="rl">Show rules for</span><button type="button" data-role="" aria-pressed="true">Air &amp; sea</button><button type="button" data-role="air" aria-pressed="false">Air (IATA DGR)</button><button type="button" data-role="sea" aria-pressed="false">Sea (IMDG Code)</button><span class="rsum" id="rsum" role="status"></span></div>
+    <p class="rwho">Each class opens left to right: <b>divisions</b> (official sub-classes), then <b>categories</b> where the rules use them, then <b>types</b> of everyday goods you will recognise. Classes without divisions skip straight to the next column. Air and sea status is a general summary: limits depend on the UN number and the current edition of the rules.</p>
+    <div class="pipe-wrap"><div class="pipe" id="pipe" role="list" aria-label="Classes"></div></div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--accent)"></i>Click a class to open it; click any box for a short note and a link to Find your path</span>
+      <span><i class="sw" style="background:var(--brand)"></i>Division: official UN sub-class</span>
+      <span><i class="sw" style="background:var(--c-blue)"></i>Category: official category</span>
+      <span><i class="sw" style="background:var(--c-amber)"></i>Type: everyday goods, grouped by this guide</span>
+      <span><b style="font:600 11px var(--mono);border:1.2px solid var(--c-amber);border-radius:3px;padding:0 4px">PG II–III</b> Packing group: I high, II medium, III low danger</span>
+      <span><i class="sw" style="background:var(--high)"></i>Red flag (mistake to avoid)</span>
+    </div>
+    <div class="scroll" id="canvas"></div>
+</div>
+</section>
+
+<section class="panel intro fsec" id="labels">
+  <div class="phead"><h2>4 · Labels &amp; marks reference</h2><div class="tools"><span class="fpill">22 labels</span><span class="fpill">12 marks</span><button type="button" class="ftog" aria-expanded="false" aria-controls="labels-b">Show ▸</button></div></div>
+  <div class="fbody" id="labels-b" hidden>
+    <p>What each class looks like on a package: the hazard labels for classes 1 to 9, and the handling marks used by air and sea. <a class="plink" href="DG_Labels_Poster_Mohan_Ekanathan.html" target="_blank" rel="noopener">Open the printable A3 poster ↗</a></p>
+    <div class="lgwrap" id="lg-labs"></div>
+    <h3 class="chk3">Handling marks and labels</h3>
+    <div class="lgwrap" id="lg-marks"></div>
+    <p class="lgnote">Reference and awareness only: drawn from the official descriptions, not certified label artwork. Use labels from approved suppliers on real packages.</p>
+  </div>
+</section>
+
+<section class="panel intro fsec" id="path">
+  <div class="phead"><h2>5 · Find your path</h2><div class="tools"><span class="fpill">Class → goods → mode → checklist</span><button type="button" id="wz-reset">Start over</button><button type="button" class="ftog" aria-expanded="false" aria-controls="path-b">Show ▸</button></div></div>
+  <div class="fbody" id="path-b" hidden>
+  <p>Pick your goods step by step and get a shipment checklist for air, sea or both. It uses the same classes, divisions and types as the process tree above.</p>
+  <nav class="wz-crumbs" id="wz-crumbs" aria-label="Your path"></nav>
+  <div class="wz-body" id="wz-body" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="panel intro fsec" id="roles">
+  <div class="phead"><h2>6 · Who does what, and practical checks</h2><div class="tools"><span class="fpill">5 roles</span><span class="fpill">7 checks</span><button type="button" class="ftog" aria-expanded="false" aria-controls="roles-b">Show ▸</button></div></div>
+  <div class="fbody" id="roles-b" hidden>
+    <p>Safe DG transport is a chain. The regulations put classification on the shipper, but every party has its own checks. Anyone who prepares, offers, accepts or handles DG needs training for their role, renewed every two years for air. Tap a role to see its job.</p>
+    <div class="chain" id="chain" role="tablist" aria-label="Roles in the DG chain"></div>
+    <div class="rdet" id="rdet" role="tabpanel" aria-live="polite"></div>
+    <h3 class="chk3">Practical checks</h3>
+    <div class="ctiles" id="ctiles"></div>
+    <div class="cdet" id="cdet" aria-live="polite" hidden></div>
+  </div>
+</section>
+
+<section class="panel intro fsec" id="refs">
+  <div class="phead"><h2>7 · Official sources</h2><div class="tools"><span class="fpill">UNECE · ICAO · IATA · IMO</span><button type="button" class="ftog" aria-expanded="false" aria-controls="refs-b">Show ▸</button></div></div>
+  <div class="fbody" id="refs-b" hidden>
+  <ul class="refs">
+    <li><a href="https://unece.org/transport/dangerous-goods" target="_blank" rel="noopener">UNECE</a>: UN Recommendations on the Transport of Dangerous Goods, Model Regulations (free to read)</li>
+    <li><a href="https://www.icao.int/Dangerous-Goods/Technical-Instructions" target="_blank" rel="noopener">ICAO</a>: Technical Instructions for the Safe Transport of Dangerous Goods by Air (Doc 9284)</li>
+    <li><a href="https://www.iata.org/en/publications/dgr" target="_blank" rel="noopener">IATA</a>: Dangerous Goods Regulations (DGR), published every year</li>
+    <li><a href="https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx" target="_blank" rel="noopener">IMO</a>: International Maritime Dangerous Goods (IMDG) Code</li>
+  </ul>
+  <p class="rwho" style="margin-top:8px">Always check the edition in force on the day of shipment. The regulations are updated every one to two years.</p>
+</div>
+</section>
+<footer>
+  <div class="legal">
+    <p class="cav"><b>Disclaimer</b></p>
+    <p>This guide is provided for general educational and awareness purposes only. It is not a dangerous goods classification, a shipper's declaration, a carrier acceptance check or a substitute for training and certification required under the applicable regulations.</p>
+    <p>Class descriptions, examples, air and sea status summaries, checks and red flags are simplified examples. Acceptance, quantity limits, packing instructions, labels and documents depend on the exact UN number, the packing group, the operator and State variations, and the edition of the regulations in force on the day of shipment.</p>
+    <p>Every dangerous goods shipment must be classified and prepared by trained personnel using the shipper's Safety Data Sheet and the current ICAO Technical Instructions, IATA Dangerous Goods Regulations, IMDG Code and any national, carrier or client requirements that apply.</p>
+    <p>The author makes no representation or warranty, express or implied, regarding the accuracy, completeness or suitability of this information for any particular shipment. Users remain solely responsible for their decisions, independent verification and compliance.</p>
+    <p>All rights in the original copyrightable material are reserved. No part of this work may be reproduced, republished, redistributed, modified, commercially exploited or presented as another person's work without prior written permission from the respective rights holder, except where permitted by applicable law.</p>
+    <p>IATA, ICAO, IMO, UNECE and the names of their publications are the property of their respective owners. Their mention does not imply endorsement, affiliation or authorization. No text or tables from their publications are reproduced here.</p>
+    <p class="cr ctr"><b>© 2026 Mohan Ekanathan. All rights reserved.</b></p>
+    <p class="ctr">General awareness only. This guide does not approve or classify any specific shipment.</p>
+    <p class="ctr">Connect on LinkedIn: <a href="https://www.linkedin.com/in/mohanekanathan" target="_blank" rel="noopener">https://www.linkedin.com/in/mohanekanathan</a></p>
+  </div>
+</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+const G="gap",T="tool";
+const D=(name,air,sea,note,kids,pg)=>({kind:"div",name,air,sea,note,pg,children:kids});
+const C=(name,air,sea,note,kids)=>({kind:"cat",name,air,sea,note,children:kids});
+const Y=(name,note,kids,o)=>Object.assign({kind:"type",name,note,children:kids},o||{});
+const K=(name,note)=>({kind:"chk",name,note});
+const F=(name,mode,note)=>({kind:"chk",name,flag:G,mode,note});
+const data={"name":"Dangerous goods","children":[
+{"name":"1. Explosives","note":"Substances and articles that can explode, burst or throw fragments. Each division also carries a compatibility letter (A to S), as in 1.4S.","children":[
+ D("1.1 Mass explosion","Forbidden","Allowed, strict stowage","The whole load can go off at once.",[Y("Blasting explosives","Examples: TNT, dynamite, some detonating cord.")]),
+ D("1.2 Projection hazard","Forbidden","Allowed, strict stowage","Throws fragments but no mass explosion.",[Y("Ammunition & shells","Some military and industrial ammunition.")]),
+ D("1.3 Fire, minor blast","Mostly forbidden","Allowed, strict stowage","Main risk is fire, with minor blast or projection.",[Y("Propellants","Some rocket and gun propellants and large display fireworks.")]),
+ D("1.4 Minor hazard","1.4S often allowed","Allowed","Small effects that stay inside the package. 1.4S is the mildest group and is often accepted on aircraft.",[
+  Y("Cartridges & safety fuses","Small-arms cartridges, safety fuses, some signal devices.",[K("Compatibility group checked","The letter after the division decides which explosives may travel together.")]),
+  Y("Consumer fireworks","Usually 1.4G.",[F("Fireworks sent as general cargo","both","Undeclared pyrotechnics are a common cause of fires. Ask what is inside every box marked 'samples'.")])]),
+ D("1.5 Very insensitive","Forbidden","Allowed, strict stowage","Mass explosion hazard, but very unlikely to start.",[Y("Blasting agents","Some bulk blasting agents used in mining.")]),
+ D("1.6 Extremely insensitive","Forbidden","Allowed, strict stowage","Articles with negligible chance of accidental initiation.")]},
+{"name":"2. Gases","note":"Compressed, liquefied, dissolved or refrigerated gases, including aerosols.","children":[
+ D("2.1 Flammable gas","Allowed with limits","Allowed","Burns when mixed with air.",[
+  Y("Aerosols (UN1950)","Spray cans: paint, lubricant, insecticide. Some aerosols are 2.2 instead.",[F("Aerosols loose or undeclared","both","Spray cans in tool kits and personal effects are DG. Declare them or take them out.")]),
+  Y("LPG & propane cylinders","Gas bottles for cooking, heating and cutting.",[K("Valves protected","Valve caps or guards fitted, cylinders secured upright or chocked.")]),
+  Y("Fuel & process gases","Natural gas, hydrogen and acetylene cylinders.")]),
+ D("2.2 Non-flammable, non-toxic","Allowed with limits","Allowed","Pressure is the hazard.",[
+  Y("Fire extinguishers","Charged extinguishers are 2.2."),
+  Y("Industrial gas cylinders","Nitrogen, CO2, argon, oxygen (oxygen also has an oxidizer risk).",[K("Test date on cylinder","Cylinders must be within their periodic test date.")]),
+  Y("Refrigerant gases","AC and refrigeration gases.")]),
+ D("2.3 Toxic gas","Almost always forbidden","Allowed, strict segregation","Poisonous if breathed in.",[Y("Chlorine & ammonia","Chlorine, anhydrous ammonia, hydrogen sulphide.")])]},
+{"name":"3. Flammable liquids","note":"Liquids that give off flammable vapour. No divisions: the packing group (PG) shows the degree of danger, set by flash point and boiling point.","children":[
+ Y("Fuels","Petrol, kerosene, jet fuel; diesel when regulated.",[K("Flash point taken from SDS","Use SDS section 9 for flash point and section 14 for UN number, class and PG.")],{pg:"PG II–III",air:"Allowed with limits",sea:"Allowed"}),
+ Y("Paints, inks & adhesives","Paints, thinners, printing inks, glues, resins.",[F("Samples sent as non-DG","air","Courier and air carriers reject or fine undeclared samples. Small quantities can still be DG.")],{pg:"PG II–III",air:"Allowed with limits",sea:"Allowed"}),
+ Y("Perfumes & alcohols","Perfumes, colognes, ethanol, many cleaning solvents.",null,{pg:"PG II–III",air:"Allowed with limits",sea:"Allowed"}),
+ Y("Highly volatile liquids","Very low boiling point, such as some ethers.",null,{pg:"PG I",air:"Tight quantity limits",sea:"Allowed"}),
+ Y("Other flammable liquids","Solvents such as toluene and xylene, and catch-all n.o.s. entries such as UN1993.",null,{pg:"PG I–III",air:"Allowed with limits",sea:"Allowed"})]},
+{"name":"4. Flammable solids","note":"Solids that catch fire easily, heat up by themselves, or give off flammable gas with water.","children":[
+ D("4.1 Flammable solid","Allowed with limits","Allowed","Also covers self-reactive substances and desensitized explosives.",[Y("Matches & sulphur","Safety matches, sulphur."),Y("Metal powders","Some aluminium, magnesium and similar powders."),Y("Other flammable solids","Catch-all n.o.s. entries such as UN1325.")],"PG II–III"),
+ D("4.2 Self-heating","Restricted, some forbidden","Allowed","Spontaneous combustion: heats up in air without a flame.",[Y("Activated carbon","Some grades of activated carbon and charcoal. By sea, carbon can no longer be exempted from the IMDG Code (since amendment 42-24)."),Y("Oily cotton waste","Rags and waste soaked with oil.",[F("Oily rags in a closed box","both","Oil-soaked waste can self-heat and ignite. Ship it only as declared DG.")])],"PG I–III"),
+ D("4.3 Dangerous when wet","Allowed with limits","Allowed, keep dry","Gives off flammable gas with water.",[Y("Calcium carbide","Used for acetylene generation."),Y("Sodium & catalysts","Alkali metals and some catalysts.",[F("Stowed where it can get wet","sea","On deck, near leaking cargo or in a wet container: water triggers the hazard.")])],"PG I–III")]},
+{"name":"5. Oxidizers","note":"Substances that give off oxygen and make other materials burn harder.","children":[
+ D("5.1 Oxidizing substance","Allowed with limits","Allowed, segregate","Feeds a fire with oxygen.",[Y("Ammonium nitrate","Fertiliser and explosive raw material."),Y("Pool chlorine","Calcium hypochlorite.",[F("Loaded next to flammables","both","Oxidizers next to fuels, wood or organic cargo turn a small fire into a big one. Follow segregation.")]),Y("Hydrogen peroxide","Industrial and cleaning grades."),Y("Other oxidizers","Potassium permanganate, nitrates and n.o.s. entries such as UN1479.")],"PG I–III"),
+ D("5.2 Organic peroxide","Limited, some forbidden","Allowed, some temp-controlled","Unstable and can decompose on its own. Uses types B to F, not packing groups.",[Y("Resin hardeners","Hardeners and catalysts for resins and polymers.",[K("Temperature control needed?","Some peroxides need a control temperature, which means a reefer by sea.")])])]},
+{"name":"6. Toxic & infectious","note":"Substances that poison, and substances that carry disease.","children":[
+ D("6.1 Toxic substance","Allowed with limits","Away from foodstuffs","Harmful if swallowed, breathed in or touched.",[Y("Pesticides","Insecticides, herbicides and similar.",[K("Kept away from food","Never load toxic goods with food or animal feed.")]),Y("Cyanides & lab chemicals","Cyanides and many laboratory reagents."),Y("Other toxic substances","Catch-all n.o.s. entries such as UN2810 and UN2811.")],"PG I–III"),
+ D("6.2 Infectious substance","Allowed, strict packing","Allowed","Carries disease. Uses categories A and B instead of packing groups.",[
+  C("Category A","Allowed, strict packing","Allowed","Can cause permanent disability or death on exposure. UN2814 and UN2900.",[Y("Cultures of dangerous pathogens","Lab cultures of high-risk organisms.")]),
+  C("Category B","Allowed, PI 650","Allowed","All other infectious substances. UN3373.",[Y("Diagnostic & patient samples","Blood, swabs and samples sent for testing.",[F("Samples without triple packaging","air","Primary receptacle, leak-proof secondary, rigid outer. Missing any layer means rejection.")])])])]},
+{"name":"7. Radioactive","note":"Material that gives off ionizing radiation. No divisions: label categories show the radiation level at the package.","children":[
+ C("Category I-White","Allowed, limits","Allowed","Very low radiation at the package surface.",[Y("Low-activity sources","Small sealed sources and some instruments.")]),
+ C("Category II-Yellow","Allowed, TI limits","Allowed, TI and segregation","Higher surface radiation; carries a transport index (TI).",[Y("Medical isotopes","Radiopharmaceuticals for hospitals."),Y("Density gauges","Nuclear gauges used in construction and oilfield work.",[K("Transport index on the label","The TI number limits how many packages go together and how far from people.")])]),
+ C("Category III-Yellow","Allowed, TI limits","Allowed, TI and segregation","Highest of the three label categories.",[Y("Radiography sources","Industrial NDT and radiography sources.")]),
+ Y("Excepted packages","Very low activity. No radioactive label on the outside, but still declared with a UN number.",null,{air:"Allowed",sea:"Allowed"})]},
+{"name":"8. Corrosives","note":"Substances that destroy skin or eat through metal. No divisions: the PG shows the degree of danger.","children":[
+ Y("Acids","Sulphuric, hydrochloric and nitric acid.",[F("Packed in material it attacks","both","Check the packaging resists the substance. A leak damages other cargo and the vessel or aircraft.")],{pg:"PG I–III",air:"Allowed with limits",sea:"Allowed, segregate"}),
+ Y("Alkalis","Caustic soda, potassium hydroxide.",null,{pg:"PG I–III",air:"Allowed with limits",sea:"Away from acids"}),
+ Y("Wet batteries","Lead-acid batteries filled with acid or alkali (UN2794, UN2795), and non-spillable batteries (UN2800). Articles: no PG.",null,{air:"Allowed, upright",sea:"Allowed"}),
+ Y("Other corrosives","Hypochlorite solution, amines and catch-all n.o.s. entries such as UN1760 and UN1759.",null,{pg:"PG I–III",air:"Allowed with limits",sea:"Allowed, segregate"})]},
+{"name":"9. Miscellaneous","note":"Goods with a hazard not covered by the other classes. No divisions.","children":[
+ Y("Lithium batteries","UN3480 ion batteries on their own, UN3481 packed with or inside equipment, UN3090 and UN3091 for lithium metal, UN3536 installed in a container.",[
+  Object.assign(K("State of charge checked","By air, lithium ion batteries on their own (UN3480) and, since 2026, packed with equipment (UN3481, PI 966) must be at 30% charge or less. Recommended for batteries inside equipment."),{mode:"air"}),
+  K("UN 38.3 test summary on file","Battery manufacturers and distributors must make the UN 38.3 test summary available. Forwarders now ask for it at booking."),
+  F("UN3480 on passenger aircraft","air","Lithium ion batteries shipped on their own fly on cargo aircraft only."),
+  F("Damaged or recalled batteries","both","Damaged, defective or recalled batteries need special approval and packing.")],{air:"PAX limits, UN3480 CAO",sea:"Allowed"}),
+ Y("Dry ice (UN1845)","Releases CO2 gas. The risk is suffocation in closed spaces.",[F("Dry ice weight not declared","air","Net kg of dry ice goes on the package and on the air waybill.")],{air:"Allowed, kg on AWB",sea:"Allowed, ventilate"}),
+ Y("Env. hazardous","UN3077 (solid) and UN3082 (liquid). Harmful to water life. By sea, packs of 5 L / 5 kg or less per single or inner packaging are exempt (SP375).",[F("Marine pollutant mark missing","sea","Sea shipments need the marine pollutant mark, even when the goods are in another class, unless each single or inner packaging is 5 L / 5 kg or less.")],{pg:"PG III",air:"Allowed",sea:"Marine pollutant mark"}),
+ Y("Airbags & life-saving appliances","Airbag modules and seatbelt pretensioners (UN3268), self-inflating life rafts and life jackets (UN2990).",null,{air:"Allowed",sea:"Allowed"}),
+ Y("Sodium-ion batteries","New in Class 9: UN3551 on their own, UN3552 packed with or inside equipment.",null,{air:"Allowed with limits",sea:"Allowed"}),
+ Y("Vehicles & engines","UN3166 for fuel-powered vehicles and engines (including hybrid entries). Since 2025, lithium battery vehicles are UN3556 (ion) or UN3557 (metal), sodium-ion vehicles UN3558; UN3171 is only for other batteries such as lead-acid.",null,{air:"Allowed, conditions",sea:"Allowed, conditions"}),
+ Y("Magnetized material","Only an air hazard: strong magnetic fields can affect aircraft compasses.",null,{air:"Regulated",sea:"Not regulated"})]}
+]};
+(function clean(n){if(n.children==null)delete n.children;else n.children.forEach(clean);})(data);
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const stageVar=i=>"--s"+(i+1);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- Tree ---------- */
+const COLS=[{x:0,w:170,h:76},{x:192,w:250,h:52},{x:464,w:260,h:44},{x:746,w:195,h:44},{x:963,w:255,h:36},{x:1240,w:240,h:30}];
+const BASECOLS=COLS.map(c=>({...c})),BASEW=1480;
+let FULLW=true;try{FULLW=localStorage.getItem("dg-fullw")!=="0";}catch(e){}
+document.body.classList.toggle("fullw",FULLW);
+function availW(id){const e=document.getElementById(id);return e?e.clientWidth:0;}
+function fitCols(){const f=FULLW?Math.max(1,Math.min(1.8,(availW("canvas")-4)/BASEW)):1;COLS.forEach((c,i)=>{c.x=BASECOLS[i].x*f;c.w=BASECOLS[i].w*f;});}
+let ROLE=null;
+function stepOf(d){return d.mid?d:d.col===5?d.parent:null;}
+function forRole(d,r){const m=d.data.mode;return !m||m==="both"||m===r;}
+function dim(d){if(!ROLE||d.depth<2)return false;return !forRole(d,ROLE);}
+function ownLines(d){const x=d.data;if(!x.air)return [];return ROLE==="air"?["Air: "+x.air]:ROLE==="sea"?["Sea: "+x.sea]:["Air: "+x.air,"Sea: "+x.sea];}
+function ownLine(d){return ownLines(d).join(" · ");}
+const HEAD=34,PAD={t:12,r:22,b:18,l:14};
+const root=d3.hierarchy(data);
+let uid=0;
+root.each(d=>{d.id=++uid;d._children=d.children;const k=d.data.kind;d.col=d.depth===0?0:d.depth===1?1:k==="div"?2:k==="cat"?3:k==="type"?4:5;d.mid=d.col>=2&&d.col<=4;});
+root.children.forEach((c,i)=>c.each(d=>d.stage=i));
+root.stage=-1;
+const short=d=>d.data.name.replace(/^\d+\.\s*/,"");
+function walk(n,f){f(n);(n._children||[]).forEach(c=>walk(c,f));}
+function countGaps(d){let n=0;walk(d,x=>{if(x.data.flag===G)n++;});return n;}
+function countSteps(d){let n=0;walk(d,x=>{if(x!==d&&!x._children)n++;});return n;}
+const TOTAL_GAPS=countGaps(root),TOTAL_STEPS=countSteps(root);
+function collapseTo(depth){walk(root,d=>{d.children=d.depth<depth?d._children:null;});}
+collapseTo(1);
+const svg=d3.select("#canvas").append("svg").attr("role","tree");
+const gHead=svg.append("g"),gLink=svg.append("g"),gNode=svg.append("g");
+let selected=root;
+
+function pathOf(d){return d.ancestors().reverse().map(a=>a.data.name).join(" › ");}
+/* Slim details: click a step or check to show a short note inside its box */
+let openStage=null;
+const TPLMAP={"Cargo data sheet":["01_Cargo_Data_Sheet.docx"],"Choose transport equipment":["16_Equipment_Selection_Guide.docx"],"Lessons learned":["17_Move_Cost_and_KPI.xlsx"],"Overload & exceptional-load check":["09_Axle_Group_Utilisation.xlsx"],"Stability, tipping & lashing calc":["08_Stability_Tipping_Calculator.xlsx","02_Load_Lashing_Calculation.docx"],"Engineering review & approval":["07_Review_Comment_Tracker.xlsx","10_Engineering_Pack_Register.xlsx"],"Transport & lashing drawings":["03_Transport_Drawing.docx","04_Lashing_Drawing.docx"],"Route survey":["14_Route_Survey_Extended_TEMPLATE.docx"],"Overhead line clearances":["11_Overhead_Line_Crossing_Checklist.docx"],"TEP & hazard assessment":["TEP_Transport_Execution_Plan_TEMPLATE.docx","HEMP_Risk_Assessment_TEMPLATE.docx"],"Lashing survey & loaded height":["MWS_Lashing_Survey_Report_TEMPLATE.docx"],"Go / no-go & toolbox talk":["12_Pre_Move_Walkdown_Checklist.docx","13_Toolbox_Talk_Minutes.docx"],"Journey management & daily log":["09_Convoy_Daily_Log.docx"],"Delivery report & close-out":["10_Delivery_Closeout_Report.docx"],"Breakdown & tyre failure":["15_Contingency_Plan_Drill_Card.docx"],"Reload, overweight & transfer":["15_Contingency_Plan_Drill_Card.docx"],"Permits":["18_Permit_and_VOC_Register.docx"],"Sandstorm & high wind":["15_Contingency_Plan_Drill_Card.docx"],"Incident escalation":["15_Contingency_Plan_Drill_Card.docx"]};
+function chipsOf(d){return d.mid&&d.data.pg?[{f:d.data.pg,l:d.data.pg}]:[];}
+function slim(note){if(!note)return "";let s=note.trim();if(s.length>260){s=s.slice(0,260);s=s.slice(0,s.lastIndexOf(" "))+"…";}return s;}
+function wrap(s,n){const out=[];let line="";s.split(/\s+/).forEach(w=>{if((line+" "+w).trim().length>n&&line){out.push(line);line=w;}else line=(line+" "+w).trim();});if(line)out.push(line);return out;}
+function detLines(d){if(!d.open||d.depth<2)return [];const n=Math.floor((d.w-26)/6.2);const a=wrap(slim(d.data.note)||"No note yet.",n);a.les=a.length;if(d.data.lesson)a.push(...wrap("Lesson: "+d.data.lesson,n));return a;}
+function markPipe(){document.querySelectorAll(".pipe button").forEach(b=>b.setAttribute("aria-current",String(!!openStage&&+b.dataset.i===openStage.stage)));}
+function closeDetail(){}
+const baseH=d=>{if(!d.mid)return COLS[d.col].h;const n=ownLines(d).length;return n?30+n*16:32;};
+const H=d=>baseH(d)+(d.open&&d.depth>=2?detLines(Object.assign(d,{w:COLS[d.col].w})).length*16+12+(d.mid?22:0):0);
+function stroke(d){
+  if(d===selected)return css("--accent");
+  if(d.data.flag===G)return css("--high");
+  if(d.data.flag===T)return css("--steel");
+  if(d.depth===1)return css(stageVar(d.stage));
+  return css("--line");
+}
+function nameY(d){if(d.mid&&ownLines(d).length)return -d.h/2+16;return d.open?-d.h/2+15:0;}
+function update(src){
+  fitCols();
+  d3.tree().nodeSize([1,1]).separation((a,b)=>((H(a)+H(b))/2+(a.parent===b.parent?10:22)))(root);
+  root.each(d=>{d.px=COLS[d.col].x;d.w=COLS[d.col].w;d.h=H(d);});
+  let top=Infinity,bot=-Infinity,maxR=0,deep=0;
+  root.each(d=>{top=Math.min(top,d.x-d.h/2);bot=Math.max(bot,d.x+d.h/2);maxR=Math.max(maxR,d.px+d.w);deep=Math.max(deep,d.col);});
+  maxR=Math.max(maxR,COLS[2].x+COLS[2].w);
+  const W=maxR+PAD.l+PAD.r,Ht=bot-top+PAD.t+PAD.b+HEAD;
+  const vy=top-PAD.t-HEAD;
+  svg.attr("viewBox",[-PAD.l,vy,W,Ht]).attr("width",null).attr("height",null).style("width","100%").style("height","auto").style("max-width",W+"px").style("min-width","640px").style("display","block");
+  svg.node().__W=W;
+  // column headers
+  const heads=["Goods","Classes","Divisions","Categories","Types","Checks & red flags"];
+  const hd=gHead.selectAll("text").data(heads);
+  hd.enter().append("text").merge(hd).attr("x",(t,i)=>COLS[i].x+2).attr("y",vy+PAD.t+10)
+    .style("font","600 10.5px "+css("--mono")).style("letter-spacing",".08em").style("fill",css("--muted"))
+    .attr("opacity",(t,i)=>i<=Math.max(deep,1)?1:.35).text(t=>t.toUpperCase());
+  const hl=gHead.selectAll("line").data(heads);
+  hl.enter().append("line").merge(hl).attr("x1",(t,i)=>COLS[i].x).attr("x2",(t,i)=>COLS[i].x+COLS[i].w)
+    .attr("y1",vy+PAD.t+18).attr("y2",vy+PAD.t+18).attr("stroke",css("--line")).attr("opacity",(t,i)=>i<=Math.max(deep,1)?1:.35);
+
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const t=svg.transition().duration(reduce?0:300);
+  const sx=src.px0??src.px??0, sy=src.x0??src.x??0;
+  const node=gNode.selectAll("g.node").data(root.descendants(),d=>d.id);
+  const en=node.enter().append("g").attr("class",d=>"node d"+d.depth).attr("tabindex",0).attr("role","treeitem")
+    .attr("transform",`translate(${sx},${sy})`).attr("opacity",0)
+    .on("click",(e,d)=>toggle(d))
+    .on("keydown",(e,d)=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle(d);}});
+  en.append("rect").attr("class","box").attr("rx",d=>d.depth<=1?8:5);
+  en.append("rect").attr("class","stripe").attr("width",4).attr("rx",2);
+  en.each(function(d){
+    const g=d3.select(this);
+    if(d.depth===0){
+      g.append("text").attr("class","t1");g.append("text").attr("class","t2");g.append("text").attr("class","t3");
+    }else if(d.depth===1){
+      g.append("circle").attr("class","badge").attr("r",15);
+      g.append("text").attr("class","bn").attr("text-anchor","middle").attr("dy","0.35em");
+      g.append("text").attr("class","t1");g.append("text").attr("class","t2");
+    }else{
+      g.append("text").attr("class","t1").attr("dy","0.34em");if(d.mid){g.append("text").attr("class","go").attr("role","button").attr("tabindex",0).style("cursor","pointer").on("click",(ev)=>{ev.stopPropagation();if(window.dgStart)window.dgStart(d.data);}).on("keydown",(ev)=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();ev.stopPropagation();if(window.dgStart)window.dgStart(d.data);}});g.append("path").attr("class","gate");g.append("text").attr("class","own").attr("dy","0.34em");}g.append("text").attr("class","det");g.append("g").attr("class","chips");
+    }
+  });
+  const tg=en.append("g").attr("class","tg");
+  tg.append("circle").attr("r",9);
+  tg.append("text").attr("text-anchor","middle").attr("dy","0.35em").style("font-size","13px").style("font-weight",700);
+
+  const all=en.merge(node);
+  all.transition(t).attr("transform",d=>`translate(${d.px},${d.x})`).attr("opacity",1);
+  all.attr("aria-expanded",d=>d._children?!!d.children:null).attr("aria-label",d=>d.data.name+(d.data.gate?" (go/no-go gate: "+d.data.gate+")":"")+(d.data.air?". "+ownLine(d):""));
+  all.style("opacity",d=>dim(d)?.28:null);
+  all.select("rect.box").attr("y",d=>-d.h/2).attr("height",d=>d.h).attr("width",d=>d.w)
+    .attr("fill",d=>d.depth===0?css("--brand"):d.data.flag===G?css("--high-bg"):d.depth===1?css("--panel"):css("--card"))
+    .attr("stroke",d=>d.depth===0?(d===selected?css("--accent"):css("--brand")):stroke(d))
+    .attr("stroke-width",d=>d===selected?2.5:d.depth===1?1.8:d.data.flag?1.4:1)
+    .style("filter",d=>d.depth<=1?"drop-shadow(0 2px 4px rgba(0,0,0,.10))":null);
+  all.select("rect.stripe").attr("y",d=>-d.h/2+6).attr("height",d=>d.h-12).attr("x",d=>d.depth<=1?-2:0)
+    .attr("fill",d=>d.depth===0?css("--accent"):d.col===2?css("--brand"):d.col===3?css("--c-blue"):d.col===4?css("--c-amber"):css(stageVar(d.stage))).style("display",d=>d.depth===1?"none":null);
+  // root text
+  all.filter(d=>d.depth===0).each(function(d){
+    const g=d3.select(this);
+    g.select(".t1").attr("x",16).attr("y",-14).text("Dangerous goods").style("font","700 18px "+css("--display")).style("fill",css("--on-brand"));
+    g.select(".t2").attr("x",16).attr("y",6).text("UN Model Regulations").style("font-size","12px").style("fill",css("--on-brand")).style("opacity",.9);
+    g.select(".t3").attr("x",16).attr("y",25).text(`9 classes · ${TOTAL_GAPS} flags`).style("font","600 12px "+css("--mono")).style("fill",css("--on-brand"));
+  });
+  // stage text
+  all.filter(d=>d.depth===1).each(function(d){
+    const g=d3.select(this),c=css(stageVar(d.stage)),isTool=d.data.name.startsWith("Tools");
+    g.select(".badge").attr("cx",26).attr("fill",c);
+    g.select(".bn").attr("x",26).text(isTool?"+":d.stage+1).style("font","700 15px "+css("--display")).style("fill",css("--panel"));
+    g.select(".t1").attr("x",50).attr("y",-5).text(short(d)).style("font","600 15px "+css("--display")).style("fill",css("--fg"));
+    const gp=countGaps(d),st=(d._children||[]).length;const kc={div:0,cat:0,type:0};walk(d,x=>{if(x.data.kind in kc)kc[x.data.kind]++;});const kdesc=[kc.div?kc.div+" div":"",kc.cat?kc.cat+" cat":"",kc.type?kc.type+" types":""].filter(Boolean).join(" · ");
+    const nt=(typeof TPL!=="undefined"&&TPL[d.stage])?TPL[d.stage].length:0;
+    g.select(".t2").attr("x",50).attr("y",14).html(`<tspan>${kdesc}</tspan>`+(nt?`<tspan dx="6" style="fill:${css("--brand")};font-weight:600">▤ ${nt}</tspan>`:"")+(gp?`<tspan dx="6" style="fill:${css("--high")};font-weight:600">● ${gp} red flag${gp>1?"s":""}</tspan>`:"")).style("font-size","12px").style("fill",css("--muted"));
+  });
+  // step text
+  all.filter(d=>d.depth>=2).select(".t1").attr("x",14).text(d=>d.data.name)
+    .style("font-size","13px").style("font-weight",d=>d.data.flag===G||d._children?600:400)
+    .style("fill",d=>d.data.flag===G?css("--high"):css("--fg"))
+    .attr("x",d=>d.data.gate?30:14).attr("y",d=>nameY(d));
+  all.filter(d=>d.mid).each(function(d){const g=d3.select(this),y=nameY(d);g.select("text.go").attr("x",14).attr("y",d.h/2-11).text("Start Find your path with this ›").style("font","600 12px "+css("--body")).style("fill",css("--accent-ink")).style("display",d.open?null:"none");
+    g.select("path.gate").attr("d",`M20,${y-6}L26,${y}L20,${y+6}L14,${y}Z`).attr("fill",css("--panel")).attr("stroke",css("--fg")).attr("stroke-width",1.5).style("display",d.data.gate?null:"none");
+    {const ot=g.select("text.own").attr("dy",null).attr("x",14).attr("y",y+16).style("font-size","11.5px").style("fill",css("--muted"));const ol=ownLines(d);const sp=ot.selectAll("tspan").data(ol);sp.exit().remove();sp.enter().append("tspan").merge(sp).attr("x",14).attr("y",(l,i)=>y+17+i*16).attr("dy","0.34em").text(l=>l);}
+    g.select("path.gate").selectAll("title").data(d.data.gate?[d.data.gate]:[]).join("title").text(t=>"Go / no-go gate: "+t);
+  });
+  all.filter(d=>d.depth>=2).each(function(d){
+    const g=d3.select(this),lines=detLines(d);
+    const tx=g.select("text.det").attr("x",14).style("font-size","12px").style("fill",css("--muted"));
+    const ts=tx.selectAll("tspan").data(lines);ts.exit().remove();
+    const y0=d.mid?-d.h/2+(ownLines(d).length?40+16*ownLines(d).length:30):-d.h/2+36;
+    ts.enter().append("tspan").merge(ts).attr("x",14).attr("y",(l,i)=>y0+i*16+(i>=lines.les?4:0)).text(l=>l).style("fill",(l,i)=>i>=lines.les?css("--fg"):null).style("font-style",(l,i)=>i>=lines.les?"italic":null);
+    const ch=chipsOf(d),cg=g.select("g.chips");
+    const cs=cg.selectAll("g.chip").data(ch,c=>c.f);cs.exit().remove();
+    const ce=cs.enter().append("g").attr("class","chip").attr("role","button").attr("tabindex",0).style("cursor","pointer");
+    ce.append("title");ce.append("rect").attr("rx",3).attr("height",18).attr("width",26);ce.append("text").attr("x",13).attr("y",13).attr("text-anchor","middle");
+    
+    const ca=ce.merge(cs);
+    const cw=c=>c.l.length*6.6+12;
+    ca.attr("transform",c=>`translate(${d.w-8-cw(c)},${nameY(d)-9})`).style("cursor","default").attr("role",null).attr("tabindex",null);
+    ca.select("title").text(c=>"Packing group: "+c.l.replace("PG ",""));
+    ca.select("rect").attr("width",cw).attr("fill",css("--panel")).attr("stroke",css("--c-amber")).attr("stroke-width",1.2);
+    ca.select("text").attr("x",c=>cw(c)/2).text(c=>c.l).style("font","600 10.5px "+css("--mono")).style("fill",css("--fg"));
+  });
+  all.select("g.tg").attr("transform",d=>`translate(${d.w},0)`).style("display",d=>d._children&&d.depth===1?null:"none");
+  all.select("g.tg circle").attr("fill",d=>d.children?css("--panel"):css(d.depth===1?stageVar(d.stage):"--accent")).attr("stroke",d=>css(d.depth===1?stageVar(d.stage):"--accent")).attr("stroke-width",1.5);
+  all.select("g.tg text").text(d=>d.children?"−":"+").style("fill",d=>d.children?css("--fg"):css("--panel"));
+  node.exit().transition(t).attr("opacity",0).attr("transform",`translate(${src.px},${src.x})`).remove();
+
+  const lk=d=>{const x0=d.source.px+d.source.w+(d.source.depth?10:0),y0=d.source.x,x1=d.target.px,y1=d.target.x,dx=(x1-x0)*.75;
+    return `M${x0},${y0}C${x0+dx},${y0} ${x1-dx},${y1} ${x1},${y1}`;};
+  const link=gLink.selectAll("path").data(root.links(),d=>d.target.id);
+  link.enter().append("path").attr("class","link").attr("opacity",0)
+    .attr("d",()=>{const p=(src.px??0)+(src.w??0);return `M${p},${sy}C${p},${sy} ${p},${sy} ${p},${sy}`;})
+    .merge(link).transition(t).attr("opacity",1).attr("d",lk)
+    .attr("stroke",d=>d.target.data.flag===G?css("--high"):d.target.depth===1?css(stageVar(d.target.stage)):css(stageVar(d.target.stage)))
+    .attr("stroke-width",d=>d.target.depth===1?2.4:1.6)
+    .attr("stroke-opacity",d=>dim(d.target)?.15:d.target.data.flag===G?.7:.55);
+  link.exit().transition(t).attr("opacity",0).remove();
+  root.each(d=>{d.x0=d.x;d.px0=d.px;});
+}
+function openKids(s){walk(s,x=>{x.children=x._children;});}
+function toggle(d){
+  if(d.depth===0){document.getElementById("collapse").click();return;}
+  if(d.depth===1){focusStage(d.stage);return;}
+  d.open=!d.open;selected=d;update(d);
+}
+function focusStage(i){
+  const s=root.children[i];
+  collapseTo(1);
+  if(openStage===s){openStage=null;selected=root;markPipe();update(s);return;}
+  openKids(s);openStage=s;selected=s;markPipe();update(s);
+}
+
+const PIPE=data.children.map(c=>c.name.replace(/^\d+\.\s*/,""));
+const pipe=document.getElementById("pipe");
+root.children.forEach((s,i)=>{
+  const b=document.createElement("button");b.type="button";b.dataset.i=i;
+  b.style.setProperty("--c",`var(${stageVar(i)})`);
+  b.innerHTML=`<span class="pn">${i+1}</span><span class="pt">${esc(PIPE[i])}</span>`;
+  const gp=countGaps(s);b.title=`${short(s)}${gp?`: ${gp} red flags`:""}`;
+  b.onclick=()=>focusStage(i);pipe.appendChild(b);
+});
+const KC={div:0,cat:0,type:0};walk(root,x=>{if(x.data.kind in KC)KC[x.data.kind]++;});
+document.getElementById("kpi").innerHTML=`<span><b>9</b> classes</span><span><b>${KC.div}</b> divisions</span><span><b>${KC.cat}</b> categories</span><span><b>${KC.type}</b> types</span><span class="kg"><b>${TOTAL_GAPS}</b> red flags</span>`;
+document.getElementById("expand").onclick=()=>{walk(root,d=>{d.children=d._children;});openStage=null;selected=root;markPipe();update(root);};
+document.getElementById("collapse").onclick=()=>{collapseTo(1);openStage=null;selected=root;markPipe();update(root);};
+(()=>{const b=document.getElementById("fullw");const set=()=>{b.setAttribute("aria-pressed",String(FULLW));b.textContent=FULLW?"Full width":"Standard width";document.body.classList.toggle("fullw",FULLW);};set();
+b.onclick=()=>{FULLW=!FULLW;try{localStorage.setItem("dg-fullw",FULLW?"1":"0");}catch(e){}set();update(root);};
+let rz;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>update(root),200);});})();
+collapseTo(1);selected=root;update(root);
+document.querySelectorAll(".roles button").forEach(b=>b.addEventListener("click",()=>{
+  ROLE=b.dataset.role||null;document.querySelectorAll(".roles button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+  const rs=document.getElementById("rsum");
+  if(ROLE){walk(root,d=>{d.children=d._children;});openStage=null;selected=root;markPipe();
+    let n=0;walk(root,d=>{if(d.data.flag&&(d.data.mode===ROLE||d.data.mode==="both"))n++;});
+    rs.textContent=`${ROLE==="air"?"Air (IATA DGR)":"Sea (IMDG Code)"} status shown under each division; ${n} red flags apply, the rest are faded`;}
+  else{rs.textContent="";collapseTo(1);openStage=null;markPipe();}
+  update(root);}));
+
+</script>
+<script>
+const UNL=[
+["0012","Small-arms cartridges (1.4S)","Cartridges & safety fuses"],["0105","Safety fuse (1.4S)","Cartridges & safety fuses"],["0336","Consumer fireworks (1.4G)","Consumer fireworks"],
+["1950","Aerosols","Aerosols (UN1950)"],["1075","LPG (liquefied petroleum gas)","LPG & propane cylinders"],["1978","Propane","LPG & propane cylinders"],
+["1044","Fire extinguishers","Fire extinguishers"],["1066","Nitrogen, compressed","Industrial gas cylinders"],["1013","Carbon dioxide","Industrial gas cylinders"],["1072","Oxygen, compressed (also an oxidizer)","Industrial gas cylinders"],
+["1078","Refrigerant gas","Refrigerant gases"],["3159","Refrigerant gas R-134a","Refrigerant gases"],["1005","Ammonia, anhydrous","Chlorine & ammonia"],["1017","Chlorine","Chlorine & ammonia"],
+["1203","Petrol (gasoline)","Fuels"],["1202","Diesel fuel / gas oil","Fuels"],["1223","Kerosene","Fuels"],["1863","Aviation fuel (jet fuel)","Fuels"],
+["1263","Paint and paint-related material","Paints, inks & adhesives"],["1210","Printing ink","Paints, inks & adhesives"],["1133","Adhesives","Paints, inks & adhesives"],
+["1266","Perfumery products","Perfumes & alcohols"],["1170","Ethanol","Perfumes & alcohols"],["1090","Acetone","Perfumes & alcohols"],
+["1944","Safety matches","Matches & sulphur"],["1350","Sulphur","Matches & sulphur"],["1362","Activated carbon","Activated carbon"],["1856","Oily rags","Oily cotton waste"],
+["1402","Calcium carbide","Calcium carbide"],["1428","Sodium","Sodium & catalysts"],
+["1942","Ammonium nitrate","Ammonium nitrate"],["1748","Calcium hypochlorite (pool chlorine)","Pool chlorine"],["2880","Calcium hypochlorite, hydrated","Pool chlorine"],["2014","Hydrogen peroxide solution","Hydrogen peroxide"],
+["3105","Organic peroxide type D, liquid","Resin hardeners"],
+["2588","Pesticide, solid, toxic","Pesticides"],["1689","Sodium cyanide","Cyanides & lab chemicals"],
+["2814","Infectious substance affecting humans (Cat A)","Cultures of dangerous pathogens"],["2900","Infectious substance affecting animals (Cat A)","Cultures of dangerous pathogens"],["3373","Biological substance, Category B","Diagnostic & patient samples"],
+["2910","Radioactive excepted package, limited quantity","Excepted packages"],["2911","Radioactive excepted package, instruments or articles","Excepted packages"],
+["1830","Sulphuric acid","Acids"],["1789","Hydrochloric acid","Acids"],["2031","Nitric acid","Acids"],["1823","Sodium hydroxide, solid","Alkalis"],["1824","Sodium hydroxide solution","Alkalis"],
+["2794","Batteries, wet, filled with acid","Wet batteries"],["2795","Batteries, wet, filled with alkali","Wet batteries"],
+["3480","Lithium ion batteries (on their own)","Lithium batteries",{li_pack:"alone",li_chem:"ion"}],["3481","Lithium ion batteries with or in equipment","Lithium batteries",{li_chem:"ion"}],
+["3090","Lithium metal batteries (on their own)","Lithium batteries",{li_pack:"alone",li_chem:"metal"}],["3091","Lithium metal batteries with or in equipment","Lithium batteries",{li_chem:"metal"}],
+["1845","Dry ice (carbon dioxide, solid)","Dry ice (UN1845)"],["3077","Environmentally hazardous substance, solid","Env. hazardous"],["3082","Environmentally hazardous substance, liquid","Env. hazardous"],
+["3166","Vehicle or engine, fuel powered","Vehicles & engines"],["3171","Battery-powered vehicle, non-lithium (e.g. lead-acid)","Vehicles & engines"],["3556","Vehicle, lithium ion battery powered","Vehicles & engines"],["3557","Vehicle, lithium metal battery powered","Vehicles & engines"],["3551","Sodium-ion batteries","Sodium-ion batteries"],["3552","Sodium-ion batteries with or in equipment","Sodium-ion batteries"],["2807","Magnetized material","Magnetized material"],
+["1993","Flammable liquid, n.o.s.","Other flammable liquids"],["2924","Flammable liquid, corrosive, n.o.s.","Other flammable liquids"],["1307","Xylenes","Other flammable liquids"],["1294","Toluene","Other flammable liquids"],
+["1268","Petroleum distillates, n.o.s.","Fuels"],["1267","Petroleum crude oil","Fuels"],["1230","Methanol (also toxic)","Perfumes & alcohols"],["1219","Isopropanol","Perfumes & alcohols"],["1139","Coating solution","Paints, inks & adhesives"],
+["1971","Natural gas / methane, compressed","Fuel & process gases"],["1001","Acetylene, dissolved","Fuel & process gases"],["1049","Hydrogen, compressed","Fuel & process gases"],
+["1006","Argon, compressed","Industrial gas cylinders"],["1046","Helium, compressed","Industrial gas cylinders"],["1956","Compressed gas, n.o.s.","Industrial gas cylinders"],["1053","Hydrogen sulphide","Chlorine & ammonia"],
+["0081","Blasting explosive, type A (1.1D)","Blasting explosives"],["0323","Power device cartridges (1.4S)","Cartridges & safety fuses"],
+["1325","Flammable solid, organic, n.o.s.","Other flammable solids"],["1309","Aluminium powder, coated","Metal powders"],
+["1479","Oxidizing solid, n.o.s.","Other oxidizers"],["3139","Oxidizing liquid, n.o.s.","Other oxidizers"],["1490","Potassium permanganate","Other oxidizers"],["3109","Organic peroxide type F, liquid","Resin hardeners"],
+["2810","Toxic liquid, organic, n.o.s.","Other toxic substances"],["2811","Toxic solid, organic, n.o.s.","Other toxic substances"],["2902","Pesticide, liquid, toxic, n.o.s.","Pesticides"],
+["1760","Corrosive liquid, n.o.s.","Other corrosives"],["1759","Corrosive solid, n.o.s.","Other corrosives"],["1791","Hypochlorite solution","Other corrosives"],["2735","Amines, liquid, corrosive, n.o.s.","Other corrosives"],
+["3264","Corrosive liquid, acidic, inorganic, n.o.s.","Acids"],["1805","Phosphoric acid solution","Acids"],["3266","Corrosive liquid, basic, inorganic, n.o.s.","Alkalis"],["1719","Caustic alkali liquid, n.o.s.","Alkalis"],
+["1814","Potassium hydroxide solution","Alkalis"],["2672","Ammonia solution (10–35%)","Alkalis"],["2800","Batteries, wet, non-spillable","Wet batteries"],
+["3268","Safety devices (airbags, seatbelt pretensioners)","Airbags & life-saving appliances"],["2990","Life-saving appliances, self-inflating","Airbags & life-saving appliances"],["3536","Lithium batteries installed in a cargo transport unit","Lithium batteries",{li_pack:"in"}]];
+{
+const SHOW_UN=false;
+const WZ={step:0,cls:null,item:null,mode:null,a:{},un:null};
+const body=document.getElementById("wz-body"),crumbs=document.getElementById("wz-crumbs");
+const strip=s=>s.replace(/^\d+\.\s+/,"");
+const KIND={div:"Division",cat:"Category",type:"Type"};
+(function link(n,p){n._p=p;(n.children||[]).forEach(c=>link(c,n));})(data,null);
+const up=n=>{const a=[];for(let x=n;x;x=x._p)a.push(x);return a;};
+const near=(n,k)=>{for(let x=n;x;x=x._p)if(x[k]!=null)return x[k];return null;};
+const clsNo=n=>{const c=up(n).find(x=>x._p===data);return c?data.children.indexOf(c)+1:0;};
+const divCode=n=>{const d=up(n).find(x=>x.kind==="div");return d?d.name.split(" ")[0]:null;};
+const catOf=n=>{const c=up(n).find(x=>x.kind==="cat");return c?c.name:null;};
+const has=(n,re)=>up(n).some(x=>re.test(x.name));
+const isLi=n=>has(n,/Lithium/);
+const DIVS=["1.1","1.2","1.3","1.4","1.5","1.6","2.1","2.2","2.3","3","4.1","4.2","4.3","5.1","5.2","6.1","6.2","7","8","9"];
+function customItem(f){const ci=+f.cd.split(".")[0];const cls=data.children[ci-1];
+  const parent=f.cd.includes(".")?(cls.children||[]).find(c=>c.kind==="div"&&c.name.startsWith(f.cd+" "))||cls:cls;
+  return {kind:"type",custom:true,name:f.name||("UN"+f.un),note:"Details entered by you",pg:f.pg?"PG "+f.pg:"",sub:f.sub,cd:f.cd,_p:parent};}
+const BYNAME={};(function m(n){BYNAME[n.name]=n;(n.children||[]).forEach(m);})(data);
+const clsOf=n=>up(n).find(x=>x._p===data);
+function startWith(node,un){if(window.dgOpen)dgOpen("path");WZ.cls=clsOf(node);WZ.item=node;WZ.mode=null;WZ.a=Object.assign({},un&&un[3]||{});WZ.un=un||null;WZ.step=2;render();document.getElementById("path").scrollIntoView({block:"start",behavior:"smooth"});}
+window.dgStart=n=>startWith(n,null);
+const noLQ=n=>{const c=clsNo(n),d=divCode(n);return c===1||c===7||d==="2.3"||d==="6.2"||has(n,/Lithium|Dry ice|Vehicles|Magnetized/);};
+const noEQ=n=>noLQ(n)||clsNo(n)===2;
+
+/* ---------- questions ---------- */
+const Q=[
+ {id:"role",m:"any",w:n=>true,q:"What is your role in this shipment?",o:[["shipper","Shipper / manufacturer","You classify, pack and declare"],["fwd","Freight forwarder","You book, check and hand over"],["cons","Consignee / importer","You receive and clear the goods"],["wh","Warehouse / packer","You pack, load or store"]]},
+ {id:"li_pack",m:"any",w:isLi,q:"How are the batteries packed?",o:[["alone","On their own","Spare or bulk batteries"],["with","Packed with equipment","In the same box, not installed"],["in","Inside equipment","Installed in the device"]]},
+ {id:"li_chem",m:"any",w:isLi,q:"Lithium ion or lithium metal?",o:[["ion","Lithium ion","Rechargeable: phones, laptops, power tools"],["metal","Lithium metal","Usually non-rechargeable: coin cells, primary batteries"]]},
+ {id:"li_size",m:"any",w:isLi,q:"How big are the batteries?",o:[["small","Small","Ion: cell up to 20 Wh, battery up to 100 Wh. Metal: cell up to 1 g, battery up to 2 g lithium"],["large","Large","Above those limits"],["unsure","Not sure","Check the Wh or lithium content on the battery"]]},
+ {id:"li_soc",m:"air",w:n=>isLi(n)&&WZ.a.li_chem!=="metal"&&WZ.a.li_pack!=="in",q:"State of charge 30% or less?",o:[["yes","Yes","Confirmed by the shipper"],["no","No",""],["unsure","Not sure",""]]},
+ {id:"air_ac",m:"air",w:n=>true,q:"Which aircraft is booked?",o:[["pax","Passenger aircraft","Belly cargo on passenger flights"],["cao","Cargo aircraft","Freighter only"],["unsure","Not sure","Ask the forwarder or airline"]]},
+ {id:"air_q",m:"air",w:n=>!noLQ(n),q:"How is it being shipped by air?",o:[["full","Fully regulated","Normal DG shipment"],["lq","Limited quantity","Small inner packs, Y packing instruction"],["eq","Excepted quantity","Very small quantities"],["unsure","Not sure",""]]},
+ {id:"sea_q",m:"sea",w:n=>!noLQ(n),q:"How is it being shipped by sea?",o:[["full","Fully regulated","Normal DG shipment"],["lq","Limited quantity","Small inner packs"],["eq","Excepted quantity","Very small quantities"],["unsure","Not sure",""]]},
+ {id:"sea_mp",m:"sea",w:n=>!has(n,/Env\./)&&clsNo(n)!==7,q:"Is it a marine pollutant?",o:[["yes","Yes","SDS section 14 says marine pollutant"],["no","No",""],["unsure","Not sure","Check SDS sections 12 and 14"]]},
+ {id:"sea_mix",m:"sea",w:n=>true,q:"Any other DG in the same container?",o:[["no","No","Only this item"],["yes","Yes","Other DG classes in the same box"],["unsure","Not sure",""]]},
+ {id:"sea_mixc",m:"sea",w:n=>WZ.a.sea_mix==="yes",q:"Which other class is in the container?",o:[1,2,3,4,5,6,7,8,9].map(i=>[String(i),"Class "+i,strip(data.children[i-1].name)])}
+];
+const qsFor=(n,ms)=>Q.filter(q=>(q.m==="any"||ms.includes(q.m))&&q.w(n));
+
+/* ---------- derived facts ---------- */
+function li(n){const a=WZ.a,ion=a.li_chem!=="metal",p=a.li_pack||"alone";
+  const un=ion?(p==="alone"?"UN3480":"UN3481"):(p==="alone"?"UN3090":"UN3091");
+  const pi=(ion?965:968)+(p==="alone"?0:p==="with"?1:2);
+  return {un,pi,ion,alone:p==="alone",small:a.li_size==="small",large:a.li_size==="large"};}
+function qmode(mode){const v=WZ.a[mode==="air"?"air_q":"sea_q"];return v==="lq"||v==="eq"?v:"full";}
+function status(n,mode){
+  if(isLi(n)){const L=li(n);if(mode==="air")return L.alone?`${L.un}: cargo aircraft only`:`${L.un}: passenger and cargo aircraft, within limits`;return `${L.un}: allowed`;}
+  return near(n,mode);}
+function warns(n,mode){
+  const w=[],a=WZ.a;
+  if(mode==="air"){
+    const st=status(n,"air")||"";
+    if(a.air_ac==="pax"&&/cargo aircraft only|CAO|forbidden/i.test(st)&&!/often/i.test(st))w.push("Booked on a passenger aircraft, but this item is cargo aircraft only or forbidden. Re-book on a freighter or change mode.");
+    if(isLi(n)&&a.li_soc==="no")w.push(a.li_pack==="with"?"State of charge above 30%: since 1 Jan 2026 lithium ion batteries packed with equipment (PI 966, above 2.7 Wh) must be at 30% or less by air. Discharge them first.":"State of charge above 30%: lithium ion batteries on their own will be refused. Discharge to 30% or less.");
+    if(isLi(n)&&a.li_pack==="in"&&a.li_chem!=="metal")w.push("For batteries inside equipment, 30% state of charge is recommended (not mandatory). Check the airline's own rules.");
+    if(isLi(n)&&a.li_soc==="unsure")w.push("Get written confirmation of the state of charge from the shipper.");
+  }else{
+    if(a.sea_mix==="yes"&&a.sea_mixc){const o=+a.sea_mixc,c=clsNo(n);
+      w.push(`Mixed load with Class ${o}: check the IMDG segregation table for Class ${c} against Class ${o} before stuffing.`+(c===o?" Same class can usually travel together, but check the entries for both UN numbers.":""));
+      const pair=[c,o].sort().join("-");
+      const known={"3-5":"Oxidizers (5.1) next to flammable liquids is a classic fire risk: expect them to be separated.","4-5":"Oxidizers with flammable solids: expect separation.","1-3":"Explosives rarely share a container with other DG.","1-1":"Explosives: compatibility letters decide what can travel together."};
+      const k=Object.keys(known).find(k=>k===pair||(k.startsWith("1-")&&(c===1||o===1)));if(k)w.push(known[k]);
+      if(clsNo(n)===8&&o===8)w.push("Acids and alkalis are both Class 8 but must be kept apart.");}
+    if(a.sea_mix==="unsure")w.push("Ask the warehouse what else is going in the container; segregation must be checked before stuffing.");
+  }
+  return w;
+}
+/* ---------- card sections ---------- */
+function hazard(n,mode){
+  const c=clsNo(n),d=divCode(n),out=[],q=qmode(mode);
+  if(q==="eq")return ["No hazard label: the excepted quantities mark (red and black \"E\" mark) goes on the package instead"];
+  if(q==="lq"&&mode==="sea")return ["No hazard label: the limited quantity mark goes on the package instead"];
+  const L={"1":"Class 1 explosive label showing the division and compatibility letter (for example 1.4S)","2.1":"Class 2.1 flammable gas label (red)","2.2":"Class 2.2 non-flammable gas label (green)","2.3":"Class 2.3 toxic gas label (white)","3":"Class 3 flammable liquid label (red)","4.1":"Class 4.1 flammable solid label (red and white stripes)","4.2":"Class 4.2 label (white top, red bottom)","4.3":"Class 4.3 dangerous when wet label (blue)","5.1":"Class 5.1 oxidizer label (yellow)","5.2":"Class 5.2 organic peroxide label (red top, yellow bottom)","6.1":"Class 6.1 toxic label (white, skull and crossbones)","8":"Class 8 corrosive label (black and white)"};
+  if(d==="6.2")out.push(catOf(n)==="Category B"?"UN3373 diamond mark with the words \"Biological substance, Category B\" (no class label)":"Class 6.2 infectious substance label");
+  else if(c===7&&n.custom)out.push("Radioactive label of the category on your documents (I-White, II-Yellow or III-Yellow); none for excepted packages");
+  else if(c===7){const cat=catOf(n);out.push(cat?`Radioactive ${cat.replace("Category ","")} label, filled in with contents and activity${/Yellow/.test(cat)?" and the transport index (TI)":""}`:"No radioactive label for excepted packages: UN number on the package");}
+  else if(isLi(n)){const Lb=li(n);
+    if(Lb.small&&Lb.alone&&mode==="air")out.push("Class 9 lithium battery label: small batteries shipped on their own by air no longer have a small-battery (Section II) relief since 2022");
+    else if(Lb.small)out.push("Lithium battery mark (red hatched border, battery symbol and UN number); no Class 9 label for small batteries"+(Lb.alone?"":". A few small batteries installed in equipment may not even need the mark: check the packing instruction"),"The old mark with a telephone number is accepted only until 31 December 2026; from 2027 the mark carries no phone number");
+    else if(Lb.large)out.push("Class 9 lithium battery label (stripes with battery symbol)");
+    else out.push("Large batteries: Class 9 lithium battery label","Small batteries: lithium battery mark instead of the label");}
+  else if(c===9){if(has(n,/Env\./))out.push("Class 9 label (black and white stripes)",mode==="sea"?"Marine pollutant mark (fish and tree)":"Environmentally hazardous substance mark (fish and tree)");
+    else if(has(n,/Magnetized/))out.push(mode==="air"?"Magnetized material label":"No label needed by sea");
+    else out.push("Class 9 label (black and white stripes)");}
+  else out.push(L[d]||L[String(c)]);
+  if(n.custom&&n.sub)out.push(`Subsidiary hazard label for Class ${n.sub}`);
+  else if(!has(n,/Category B|Excepted/)&&!isLi(n))out.push("Any subsidiary hazard label listed for the UN number");
+  if(mode==="air"&&q==="lq")out.push("Hazard labels are still needed for limited quantities by air");
+  return out;
+}
+function marks(n,mode){
+  const c=clsNo(n),d=divCode(n),q=qmode(mode),a=WZ.a,m=[];
+  if(q==="eq")return ["Excepted quantities mark with the class number and the shipper's or consignee's name if not shown elsewhere","Package must be strong enough for a drop test; inner quantities very small"];
+  m.push(isLi(n)?`${li(n).un} and proper shipping name on every package`:WZ.un?`UN${WZ.un[0]} and the proper shipping name on every package`:"UN number and proper shipping name on every package");
+  if(mode==="air")m.push("Shipper and consignee name and address on the package");
+  if(c===3||c===8||d==="6.1")m.push("Orientation arrows (this way up) for liquids, on two opposite sides");
+  if(has(n,/Dry ice/))m.push("Net quantity of dry ice in kg on the package");
+  if(mode==="air"&&(a.air_ac==="cao"||/cargo aircraft only/i.test(status(n,"air")||"")))m.push("Cargo Aircraft Only label next to the hazard label");
+  if(q==="lq")m.push(mode==="air"?"Limited quantity mark with \"Y\" in the centre":"Limited quantity mark (black and white diamond); container marked for limited quantities");
+  if(mode==="sea"&&q!=="lq"&&!(isLi(n)&&li(n).small))m.push("Container placards on all four sides");
+  if(mode==="sea"&&(a.sea_mp==="yes"||has(n,/Env\./)))m.push("Marine pollutant mark on packages and on all four sides of the container, unless each single or inner packaging holds 5 L / 5 kg or less (then the marine pollutant rules do not apply)"+(has(n,/Env\./)?". For UN3077/UN3082 such small packs are not subject to the IMDG Code at all (SP375)":""));
+  if(mode==="sea"&&a.sea_mp==="unsure")m.push("Marine pollutant: confirm from the SDS before marking");
+  return m;
+}
+function packing(n,mode){
+  const pg=near(n,"pg"),c=clsNo(n),d=divCode(n),q=qmode(mode),p=[];
+  if(q==="eq")return ["Inner, intermediate and outer packaging as the excepted quantity rules require","Inner quantity per pack and total per package within the E-code limits for the UN number"];
+  if(isLi(n)){const Lb=li(n);p.push(mode==="air"?`Packing instruction ${Lb.pi} (${Lb.un})`:`IMDG packing instruction P903 (${Lb.un})`);
+    if(Lb.alone&&mode==="air")p.push(`Packaging and per-package limits as PI ${Lb.pi} Section IA (large) or IB (small batteries) requires: check the current DGR`);
+    else p.push(Lb.small?"Strong outer packaging"+(mode==="air"?"; Section II limits per package apply by air":""):Lb.large?"UN-specification packaging meeting the PG II performance standard":"Large batteries: UN-specification packaging to PG II standard; small batteries: strong outer packaging");
+    p.push("Batteries protected against short circuit and against movement inside the box","Battery type passed UN 38.3 testing; test summary available from the manufacturer or distributor");
+    if(!Lb.alone&&Lb.ion===true&&Lb.small)p.push("Equipment switched off and protected against accidental activation");}
+  else if(c===7)p.push(catOf(n)?"Radioactive package of the type the activity needs (industrial, Type A or Type B)":"Excepted package: strong outer packaging, no leakage of contents");
+  else if(d==="6.2")p.push(catOf(n)==="Category B"?"Triple packaging: leak-proof primary, leak-proof secondary, rigid outer (PI 650 by air)":"Triple packaging in UN-specification 6.2 packaging, with an itemised list of contents between secondary and outer");
+  else if(q==="lq")p.push("Combination packaging: small inner packs in a strong outer box, within the limited quantity limits for the UN number",mode==="air"?"No UN-specification box needed, but the package must pass a drop test":"No UN-specification box needed");
+  else if(pg){const x={I:"X",II:"Y",III:"Z"},lv=pg.replace("PG ","").split("–");
+    p.push(`Packing group ${pg.replace("PG ","")}: degree of danger`,`UN-specification packaging tested to the right level (X = PG I, Y = PG II, Z = PG III); for this item: ${lv.map(l=>x[l]).filter(Boolean).join(" or ")} or higher`);}
+  else p.push("Packaging set by the packing instruction for the UN number (this item has no packing group)");
+  if(mode==="air"&&!isLi(n))p.push(WZ.a.air_ac==="pax"?"Quantity per package within the passenger aircraft limit":WZ.a.air_ac==="cao"?"Quantity per package within the cargo aircraft limit":"Quantity per package within the passenger or cargo aircraft limit");
+  if(mode==="sea")p.push("Packages braced and secured in the container"+(WZ.a.sea_mix==="yes"?"; segregation from the other DG as the IMDG table requires":""));
+  return p;
+}
+function docs(n,mode){
+  const d=[],q=qmode(mode);
+  if(mode==="air"){
+    if(q==="eq")d.push("No Shipper's Declaration; the air waybill states \"Dangerous goods in excepted quantities\" and the number of packages");
+    else if(has(n,/Category B/))d.push("No Shipper's Declaration for UN3373; the air waybill names it as \"UN3373 Biological substance, Category B\"");
+    else if(has(n,/Dry ice/))d.push("No Shipper's Declaration when dry ice is the only DG; the air waybill shows UN1845, the number of packages and the net kg");
+    else if(isLi(n)){const Lb=li(n);d.push(Lb.alone?"Shipper's Declaration for Dangerous Goods, signed by a trained person (needed for batteries on their own, small or large)":Lb.small?`No Shipper's Declaration for small batteries (Section II of PI ${Lb.pi}); the air waybill carries the lithium battery statement`:Lb.large?"Shipper's Declaration for Dangerous Goods, signed by a trained person":"Large batteries: Shipper's Declaration. Small batteries: air waybill statement only");d.push("UN 38.3 test summary and SDS ready: forwarders and airlines often ask for them at booking");}
+    else d.push("Shipper's Declaration for Dangerous Goods, completed and signed by a trained person"+(q==="lq"?", showing \"Ltd Qty\"":""),"Air waybill handling information: \"Dangerous goods as per attached Shipper's Declaration\"");
+    d.push(has(n,/Category B/)||q==="eq"?"Airline acceptance of the packaging and air waybill wording":"Acceptance check by the airline or its agent; the airline issues the NOTOC to the captain");
+    d.push("Check State and operator variations for the countries and airline on the route: they can be stricter than the DGR");
+  }else{
+    if(isLi(n)&&li(n).small)d.push("Small batteries can use the IMDG special provision for small lithium batteries: lithium battery mark, and most other IMDG requirements do not apply. Confirm with the line.");
+    if(isLi(n)||has(n,/Sodium/))d.push("Declare the batteries at booking with SDS and UN 38.3 test summary: many forwarders and lines now require this even when the batteries are not regulated");
+    d.push("Dangerous goods declaration (IMO multimodal DG form or the carrier's equivalent), signed by a trained person"+(q==="lq"?", marked \"Limited quantity\"":q==="eq"?", stating \"Dangerous goods in excepted quantities\"":"")+(WZ.a.sea_mp==="yes"?" and \"Marine pollutant\"":""),
+      "Container or vehicle packing certificate signed by the person who supervised packing","Emergency response information (EmS) and a 24-hour contact","DG acceptance from the shipping line before the booking is confirmed");
+  }
+  return d;
+}
+function roleLines(n,mode){const r=WZ.a.role;if(!r)return [];const air=mode==="air";
+  const L={shipper:["You are responsible for the classification: confirm it from the SDS and the current regulations","Packing, marking, labelling and the declaration must be done by staff with valid DG training (renewed every two years)","Give the forwarder the SDS"+(isLi(n)?", the UN 38.3 test summary":"")+" and accurate weights before booking"],
+   fwd:["Check the shipper's declaration and documents against the packages before you hand over","Watch for undeclared or mis-declared DG in general cargo descriptions","Get "+(air?"airline":"shipping line")+" acceptance before the booking is confirmed, and keep copies of the documents for audit"],
+   cons:["Check the importing country's rules early: hazardous chemicals often need an import permit from the national authority, and the importer may need its own permit to store and handle them","Arrange DG-approved storage and handling at the receiving site","Share any local permit or labelling requirements with the shipper before dispatch"],
+   wh:["Only trained staff pack, load or store DG","Check every package for damage, leaks and correct labels before loading; segregate incompatible classes in storage"+(air?"":" and in the container"),air?"Build-up and loading follow the airline's instructions":"Sign the container packing certificate only after checking packing and securing"]};
+  return L[r]||[];}
+function watch(n,mode){const out=[];const sub=x=>{if(x.kind==="chk"&&!(x.mode&&x.mode!=="both"&&x.mode!==mode))out.push(x);(x.children||[]).forEach(sub);};sub(n);return out;}
+function answers(n,mode){
+  const r=[];qsFor(n,[mode]).forEach(q=>{const v=WZ.a[q.id];if(!v)return;const o=q.o.find(x=>x[0]===v);if(o)r.push(q.q.replace(/\?$/,"")+": "+o[1]);});
+  if(isLi(n)){const L=li(n);r.unshift(mode==="air"?`${L.un} · packing instruction ${L.pi}`:`${L.un} · IMDG P903`);}
+  return r;
+}
+function card(n,mode){
+  const st=status(n,mode)||"Check the rules for the UN number",no=/forbidden|cargo aircraft only/i.test(st)&&!/some|often|mostly/i.test(st)&&WZ.a.air_ac==="pax"||(/^forbidden$/i.test(st));
+  const w=watch(n,mode),wr=warns(n,mode),an=answers(n,mode);
+  const li_=a=>a.map(x=>`<li>${esc(x)}</li>`).join("");
+  return `<div class="rc ${mode}"><h3>${mode==="air"?"By air · IATA DGR":"By sea · IMDG Code"}</h3>
+   <div class="st${no?" no":""}"><b>Status:</b> ${esc(st)}</div>
+   ${n.custom?`<section class="ent"><h4>Based on the details you entered</h4><ul><li>UN${esc(WZ.un[0])} · Class ${esc(n.cd)} · ${n.pg?esc(n.pg):"no packing group"}${n.sub?" · subsidiary hazard "+esc(n.sub):""}</li><li>Check these match section 14 of the SDS and the current DG list.</li></ul></section>`:""}
+   ${wr.length?`<section class="wr"><h4>Action needed</h4><ul>${wr.map(x=>`<li class="flag">${esc(x)}</li>`).join("")}</ul></section>`:""}
+   ${an.length?`<section><h4>Your answers</h4><ul>${li_(an)}</ul></section>`:""}
+   <section><h4>Labels</h4><ul>${li_(hazard(n,mode))}</ul></section>
+   <section><h4>Marks</h4><ul>${li_(marks(n,mode))}</ul></section>
+   <section><h4>Packaging</h4><ul>${li_(packing(n,mode))}</ul></section>
+   <section><h4>Documents</h4><ul>${li_(docs(n,mode))}</ul></section>
+   ${roleLines(n,mode).length?`<section><h4>For your role</h4><ul>${li_(roleLines(n,mode))}</ul></section>`:""}
+   <section><h4>Watch for</h4><ul>${w.length?w.map(x=>`<li class="${x.flag?"flag":""}">${x.flag?"Red flag: ":""}${esc(x.name)}. ${esc(x.note||"")}</li>`).join(""):"<li>No specific red flags in this guide for this item.</li>"}</ul></section>
+  </div>`;
+}
+function textCard(n,mode){
+  const l=(h,a)=>a.length?h+"\n"+a.map(x=>"- "+x).join("\n"):"";
+  return [`${mode==="air"?"BY AIR (IATA DGR)":"BY SEA (IMDG CODE)"}`,n.custom?`Based on details entered by the user: UN${WZ.un[0]}, Class ${n.cd}, ${n.pg||"no PG"}${n.sub?", subsidiary "+n.sub:""}. Check against the SDS.`:"","Status: "+(status(n,mode)||"check"),l("Action needed",warns(n,mode)),l("Your answers",answers(n,mode)),l("Labels",hazard(n,mode)),l("Marks",marks(n,mode)),l("Packaging",packing(n,mode)),l("Documents",docs(n,mode)),l("For your role",roleLines(n,mode)),l("Watch for",watch(n,mode).map(x=>(x.flag?"RED FLAG: ":"")+x.name))].filter(Boolean).join("\n\n");
+}
+function pathName(n){return up(n).reverse().slice(1).map(x=>strip(x.name)).join(" › ");}
+const MS=()=>WZ.mode==="both"?["air","sea"]:[WZ.mode];
+
+/* ---------- render ---------- */
+function renderCrumbs(){
+  const lab=[WZ.cls?strip(WZ.cls.name):"Class",WZ.un?"UN"+WZ.un[0]:WZ.item?strip(WZ.item.name):"Goods",WZ.mode?{air:"Air",sea:"Sea",both:"Air & sea"}[WZ.mode]:"Mode","Details","Checklist"];
+  crumbs.innerHTML=lab.map((s,i)=>`${i?'<span class="sep" aria-hidden="true">›</span>':""}<button type="button" data-s="${i}" ${i===WZ.step?'aria-current="step"':""} ${i>WZ.step?"disabled":""}>${i+1}. ${esc(s)}</button>`).join("");
+  crumbs.querySelectorAll("button").forEach(b=>b.onclick=()=>{WZ.step=+b.dataset.s;render();});
+}
+function tile(o){return `<button type="button" class="wz-t ${o.cls||""}" data-k="${o.k}">${o.n!=null?`<span class="n">${o.n}</span>`:""}<span><b>${esc(o.t)}${o.pg?`<span class="pgc">${esc(o.pg)}</span>`:""}</b>${o.s?`<small>${esc(o.s)}</small>`:""}</span></button>`;}
+let IDX=[];
+function render(){
+  renderCrumbs();IDX=[];const reg=n=>{IDX.push(n);return IDX.length-1;};
+  if(WZ.step===0){
+    body.innerHTML=`<div class="wz-un" ${SHOW_UN?"":"hidden"}><label for="wz-unq" class="wz-q" style="display:block">Know the UN number?</label>
+      <div class="wz-unrow"><span class="wz-unp">UN</span><input id="wz-unq" inputmode="search" autocomplete="off" placeholder="e.g. 3480, 1263 or paint"></div>
+      <div id="wz-unres" class="wz-unres" role="listbox" aria-label="Matching UN numbers"></div>
+      <p class="wz-unhint">Shortcuts for ${UNL.length} common UN numbers. Not listed? <button type="button" class="wz-link" id="wz-own">Look it up and enter it yourself</button></p>
+      <div id="wz-ownbox" class="wz-own" hidden>
+        <p class="wz-q" style="font-size:15px;margin:4px 0 6px">1. Look it up (opens in a new tab)</p>
+        <ul class="wz-look"><li><b>Safety Data Sheet (SDS), section 14</b>: ask the supplier. It shows the UN number, class, packing group and any subsidiary hazard for your exact product.</li>
+        <li><a href="https://unece.org/transport/dangerous-goods" target="_blank" rel="noopener">UNECE: UN Model Regulations ↗</a> The Dangerous Goods List is in Volume I, chapter 3.2 (free to read).</li></ul>
+        <p class="wz-q" style="font-size:15px;margin:12px 0 6px">2. Enter what you found</p>
+        <form id="wz-form" class="wz-form" novalidate>
+          <label>UN number<span class="wz-unrow" style="max-width:220px"><span class="wz-unp">UN</span><input id="f-un" inputmode="numeric" maxlength="4" placeholder="1234"></span><small class="wz-err" id="e-un"></small></label>
+          <label>Class or division<select id="f-cd"><option value="">Choose…</option>${DIVS.map(x=>`<option>${x}</option>`).join("")}</select><small class="wz-err" id="e-cd"></small></label>
+          <label>Packing group<select id="f-pg"><option value="">None / not shown</option><option>I</option><option>II</option><option>III</option></select></label>
+          <label><span>Subsidiary hazard <i>(optional)</i></span><select id="f-sub"><option value="">None</option>${DIVS.map(x=>`<option>${x}</option>`).join("")}</select></label>
+          <label class="wide"><span>Name <i>(optional)</i></span><input id="f-name" maxlength="80" placeholder="e.g. Corrosion inhibitor"></label>
+          <div class="wide"><button type="submit" class="wz-sub">Continue with these details</button></div>
+        </form></div></div>
+      <p class="wz-q">1. ${SHOW_UN?"Or pick the class":"Pick the class"}</p><div class="wz-tiles">${data.children.map((c,i)=>tile({k:reg(c),n:i+1,t:strip(c.name),s:(c.note||"").split(".")[0]})).join("")}</div>
+    <p class="wz-note">Not sure of the class? Look at section 14 of the Safety Data Sheet (SDS), or browse the process tree above.</p>`;
+    body.querySelectorAll(".wz-tiles .wz-t").forEach(b=>b.onclick=()=>{WZ.cls=IDX[+b.dataset.k];WZ.item=null;WZ.mode=null;WZ.a={};WZ.un=null;WZ.step=1;render();});
+    const qi=document.getElementById("wz-unq"),rs=document.getElementById("wz-unres");
+    const show=()=>{const v=qi.value.trim().toLowerCase().replace(/^un\s*/,"");if(!v){rs.innerHTML="";return;}
+      const hits=UNL.filter(u=>u[0].startsWith(v)||u[1].toLowerCase().includes(v)).slice(0,8);
+      rs.innerHTML=hits.length?hits.map((u,i)=>{const t=BYNAME[u[2]];return `<button type="button" class="wz-unh" data-i="${UNL.indexOf(u)}"><b>UN${u[0]}</b> ${esc(u[1])}<small>${esc(strip(clsOf(t).name))} › ${esc(strip(t.name))}</small></button>`;}).join(""):`<p class="wz-unnone">Not in the shortcuts. Use "Look it up and enter it yourself" below.</p>`;
+      rs.querySelectorAll(".wz-unh").forEach(b=>b.onclick=()=>{const u=UNL[+b.dataset.i];startWith(BYNAME[u[2]],u);});};
+    const ob=document.getElementById("wz-ownbox");document.getElementById("wz-own").onclick=()=>{ob.hidden=!ob.hidden;if(!ob.hidden){const v=qi.value.replace(/\D/g,"").slice(0,4);if(v)document.getElementById("f-un").value=v;document.getElementById("f-un").focus();}};
+    ["f-un","f-cd"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{document.getElementById("e-"+id.slice(2)).textContent="";}));
+    document.getElementById("wz-form").onsubmit=ev=>{ev.preventDefault();
+      const f={un:document.getElementById("f-un").value.trim(),cd:document.getElementById("f-cd").value,pg:document.getElementById("f-pg").value,sub:document.getElementById("f-sub").value,name:document.getElementById("f-name").value.trim()};
+      let ok=true;if(!/^\d{4}$/.test(f.un)){document.getElementById("e-un").textContent="Enter the 4-digit UN number";ok=false;}
+      if(!f.cd){document.getElementById("e-cd").textContent="Choose the class or division";ok=false;}
+      if(f.sub&&f.sub===f.cd){document.getElementById("e-cd").textContent="Subsidiary hazard can't be the same as the class";ok=false;}
+      if(!ok)return;
+      const hit=UNL.find(u=>u[0]===f.un);
+      const it=customItem(f);WZ.cls=clsOf(it._p)||it._p;WZ.item=it;WZ.mode=null;WZ.a={};WZ.un=[f.un,f.name||(hit?hit[1]:"Entered by you")];WZ.step=2;render();document.getElementById("path").scrollIntoView({block:"start"});};
+    qi.addEventListener("input",show);qi.addEventListener("keydown",ev=>{if(ev.key==="Enter"){const f=rs.querySelector(".wz-unh");if(f)f.click();}});
+  }else if(WZ.step===1){
+    let h=`<p class="wz-q">2. What exactly are you shipping?</p><p class="wz-note" style="margin:0 0 10px">Pick the closest type. If none fits, pick its division or category.</p><div class="wz-tiles" style="grid-template-columns:1fr">`;
+    const walk=(n,lvl)=>{(n.children||[]).forEach(c=>{if(c.kind==="chk")return;h+=tile({k:reg(c),cls:"k-"+c.kind+(lvl?" sub":""),t:strip(c.name),pg:c.pg,s:KIND[c.kind]+(c.note?" · "+c.note.split(". ")[0].replace(/\.$/,""):"")});walk(c,lvl+1);});};
+    walk(WZ.cls,0);body.innerHTML=h+"</div>";
+    body.querySelectorAll(".wz-t").forEach(b=>b.onclick=()=>{WZ.item=IDX[+b.dataset.k];WZ.mode=null;WZ.a={};WZ.un=null;WZ.step=2;render();});
+  }else if(WZ.step===2){
+    const n=WZ.item;
+    body.innerHTML=`<p class="wz-q">3. How will it travel?</p><div class="wz-modes">
+      ${tile({k:"air",t:"By air",s:"IATA DGR · "+(near(n,"air")||"check")})}
+      ${tile({k:"sea",t:"By sea",s:"IMDG Code · "+(near(n,"sea")||"check")})}
+      ${tile({k:"both",t:"Compare both",s:"Air and sea side by side"})}</div>`;
+    body.querySelectorAll(".wz-t").forEach(b=>b.onclick=()=>{WZ.mode=b.dataset.k;WZ.step=3;render();});
+  }else if(WZ.step===3){
+    const n=WZ.item,qs=qsFor(n,MS());
+    const grp={any:"About you and the goods",air:"By air",sea:"By sea"};let last=null;
+    let h=`<p class="wz-q">4. A few details</p><p class="wz-note" style="margin:0 0 10px">Answer what you know. "Not sure" is fine: the checklist will tell you what to confirm.</p>`;
+    qs.forEach(q=>{if(q.m!==last){h+=`<div class="wz-grp">${grp[q.m]}</div>`;last=q.m;}
+      h+=`<fieldset class="wz-qf"><legend>${esc(q.q)}</legend><div class="wz-opts">${q.o.map(o=>`<button type="button" class="wz-o" data-q="${q.id}" data-v="${o[0]}" aria-pressed="${WZ.a[q.id]===o[0]}"><b>${esc(o[1])}</b>${o[2]?`<small>${esc(o[2])}</small>`:""}</button>`).join("")}</div></fieldset>`;});
+    if(!qs.length)h+=`<p>No extra questions for this item.</p>`;
+    h+=`<div class="wz-acts"><button type="button" class="pri" id="wz-go">Build checklist</button><button type="button" id="wz-back">Back</button></div>`;
+    body.innerHTML=h;
+    body.querySelectorAll(".wz-o").forEach(b=>b.onclick=()=>{WZ.a[b.dataset.q]=b.dataset.v;const y=window.scrollY;render();window.scrollTo(0,y);});
+    document.getElementById("wz-go").onclick=()=>{WZ.step=4;render();document.getElementById("path").scrollIntoView({block:"start"});};
+    document.getElementById("wz-back").onclick=()=>{WZ.step=2;render();};
+  }else{
+    const n=WZ.item,ms=MS();
+    body.innerHTML=`<div class="wz-head"><b>${WZ.un?"UN"+WZ.un[0]+" · "+esc(WZ.un[1]):esc(strip(n.name))}</b><span>${esc(pathName(n))}${near(n,"pg")?" · "+esc(near(n,"pg")):""}</span></div>
+     <div class="wz-res${ms.length>1?" two":""}">${ms.map(m=>card(n,m)).join("")}</div>
+     <p class="wz-note"><b>Before you ship:</b> confirm the exact UN number, proper shipping name, packing group and limits in the current IATA DGR or IMDG Code and the shipper's SDS. The declaration must be prepared and signed by a trained, certified person. This checklist is for awareness only and does not classify or approve a shipment.</p>
+     <div class="wz-acts"><button type="button" class="pri" id="wz-copy">Copy checklist</button><button type="button" id="wz-print">Print / save as PDF</button><button type="button" id="wz-back">Change answers</button><span class="wz-msg" id="wz-msg" role="status"></span></div>`;
+    const msg=t=>{document.getElementById("wz-msg").textContent=t;};
+    document.getElementById("wz-copy").onclick=async()=>{const t=`DG CHECKLIST: ${WZ.un?"UN"+WZ.un[0]+" "+WZ.un[1]:strip(n.name)} (${pathName(n)})\n\n`+ms.map(m=>textCard(n,m)).join("\n\n")+"\n\nAwareness only. Confirm with the current IATA DGR / IMDG Code and a certified DG person.";
+      try{await navigator.clipboard.writeText(t);msg("Checklist copied.");}catch(e){msg("Copy is blocked here. Select the text on the card and copy it.");}};
+    document.getElementById("wz-print").onclick=()=>{try{window.print();msg("If no print window opened, printing is blocked in this preview. Use Copy, or print from the published page.");}catch(e){msg("Printing is blocked in this preview. Use Copy instead.");}};
+    document.getElementById("wz-back").onclick=()=>{WZ.step=3;render();};
+  }
+}
+document.getElementById("wz-reset").onclick=()=>{WZ.step=0;WZ.cls=WZ.item=WZ.mode=null;WZ.a={};WZ.un=null;render();};
+render();
+}
+
+</script>
+<script>(function(){const b=document.getElementById("rmore");if(!b)return;b.addEventListener("click",()=>{const o=b.getAttribute("aria-expanded")!=="true";document.querySelectorAll("header .more").forEach(p=>p.hidden=!o);b.setAttribute("aria-expanded",o);b.textContent=o?"Read less ▴":"Read more ▸";});})();</script>
+<script>
+/* DG label and mark drawings, by Mohan Ekanathan guide. Reference only. */
+const DGL=(()=>{
+const OR="#F7941D",RD="#E31B23",GN="#00A651",BL="#0065B3",YE="#FFDD00",BK="#111111",WH="#FFFFFF";
+let uid=0;
+const D="50,1 99,50 50,99 1,50",DI="50,6 94,50 50,94 6,50";
+function dia(bg,inner,body,num,numCol){const id="dg"+(++uid);
+  return `<svg viewBox="0 0 100 100" class="lbl" aria-hidden="true"><defs><clipPath id="${id}"><polygon points="${D}"/></clipPath></defs><g clip-path="url(#${id})">${bg}</g><polygon points="${DI}" fill="none" stroke="${inner}" stroke-width="1.6"/>${body}${num!=null?`<text x="50" y="88" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="${String(num).length>2?10:12}" fill="${numCol||BK}">${num}</text>`:""}<polygon points="${D}" fill="none" stroke="#333" stroke-width="0.8"/></svg>`;}
+const full=c=>`<rect width="100" height="100" fill="${c}"/>`;
+const halves=(t,b)=>`<rect width="100" height="50" fill="${t}"/><rect y="50" width="100" height="50" fill="${b}"/>`;
+const stripes=(c,top)=>{let s=`<rect width="100" height="100" fill="${WH}"/>`;for(let x=4;x<100;x+=12)s+=`<rect x="${x}" y="0" width="6" height="${top?50:100}" fill="${c}"/>`;return s;};
+const flame=(c,y=30)=>`<path d="M50 ${y-18} C44 ${y-8} 38 ${y-4} 40 ${y+6} C41 ${y+12} 46 ${y+15} 50 ${y+15} C56 ${y+15} 61 ${y+11} 61 ${y+4} C61 ${y-2} 56 ${y-4} 55 ${y-10} C53 ${y-5} 52 ${y-3} 50 ${y-2} C51 ${y-8} 51 ${y-13} 50 ${y-18}Z" fill="${c}"/>`;
+const bomb=c=>`<circle cx="48" cy="32" r="11" fill="${c}"/><path d="M55 23 q5 -6 9 -5" stroke="${c}" stroke-width="2.2" fill="none"/><g stroke="${c}" stroke-width="2" stroke-linecap="round"><line x1="67" y1="14" x2="70" y2="10"/><line x1="69" y1="19" x2="74" y2="18"/><line x1="64" y1="12" x2="63" y2="7"/></g>`;
+const cyl=c=>`<rect x="40" y="18" width="20" height="30" rx="5" fill="${c}" transform="rotate(-25 50 33)"/><rect x="47" y="12" width="6" height="6" fill="${c}" transform="rotate(-25 50 33)"/>`;
+const skull=c=>`<circle cx="50" cy="27" r="9" fill="${c}"/><rect x="45" y="32" width="10" height="6" fill="${c}"/><circle cx="46.5" cy="26" r="2.4" fill="${WH}"/><circle cx="53.5" cy="26" r="2.4" fill="${WH}"/><g stroke="${c}" stroke-width="3" stroke-linecap="round"><line x1="36" y1="38" x2="64" y2="48"/><line x1="64" y1="38" x2="36" y2="48"/></g>`;
+const bio=c=>`<g fill="none" stroke="${c}" stroke-width="3.2"><circle cx="50" cy="24" r="7"/><circle cx="42" cy="38" r="7"/><circle cx="58" cy="38" r="7"/></g><circle cx="50" cy="33" r="3" fill="${c}"/>`;
+const trefoil=c=>`<circle cx="50" cy="30" r="3" fill="${c}"/><path d="M50 30 L44 19 A12.5 12.5 0 0 1 56 19 Z M50 30 L62 31 A12.5 12.5 0 0 1 56 41 Z M50 30 L44 41 A12.5 12.5 0 0 1 38 31 Z" fill="${c}"/>`;
+const corr=c=>`<path d="M38 14 l6 0 l-2 12 l-2 0 z M56 14 l6 0 l-2 12 l-2 0z" fill="${c}"/><path d="M41 30 l-1 4 M59 30 l-1 4" stroke="${c}" stroke-width="2"/><rect x="30" y="38" width="16" height="6" rx="2" fill="${c}"/><rect x="54" y="38" width="16" height="6" fill="${c}"/>`;
+const ox=c=>`<circle cx="50" cy="38" r="8" fill="none" stroke="${c}" stroke-width="3"/>${flame(c,24).replace(/fill="[^"]*"/,`fill="${c}"`)}`;
+const batt=c=>`<rect x="32" y="56" width="16" height="22" rx="2" fill="none" stroke="${c}" stroke-width="2.4"/><rect x="37" y="53" width="6" height="3" fill="${c}"/><rect x="52" y="56" width="16" height="22" rx="2" fill="none" stroke="${c}" stroke-width="2.4"/><rect x="57" y="53" width="6" height="3" fill="${c}"/><path d="M58 60 l-3 8 l5 0 l-3 8" stroke="${c}" stroke-width="2" fill="none"/>`;
+const txt=(t,y,s,c)=>`<text x="50" y="${y}" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="${s}" fill="${c}">${t}</text>`;
+const radBars=(n)=>{let s="";const w=3,g=4,st=50-((n*w+(n-1)*g)/2);for(let i=0;i<n;i++)s+=`<rect x="${st+i*(w+g)}" y="64" width="${w}" height="12" fill="${RD}"/>`;return s;};
+const LABELS=[
+ {c:1,id:"1.1-1.3",n:"Explosive 1.1, 1.2, 1.3",m:"Mass explosion, projection or fire hazard",e:"Blasting explosives, propellants",svg:()=>dia(full(OR),BK,bomb(BK)+txt("1.1–1.3 *",64,9,BK),1)},
+ {c:1,id:"1.4",n:"Explosive 1.4",m:"Minor explosion hazard, kept in the package",e:"Small-arms cartridges, safety fuses",svg:()=>dia(full(OR),BK,txt("1.4",44,26,BK),1)},
+ {c:1,id:"1.5",n:"Explosive 1.5",m:"Very insensitive, mass explosion hazard",e:"Blasting agents",svg:()=>dia(full(OR),BK,txt("1.5",44,26,BK),1)},
+ {c:1,id:"1.6",n:"Explosive 1.6",m:"Extremely insensitive articles",e:"Rare in normal freight",svg:()=>dia(full(OR),BK,txt("1.6",44,26,BK),1)},
+ {c:2,id:"2.1",n:"Flammable gas",m:"Burns when mixed with air",e:"Aerosols, LPG, propane",svg:()=>dia(full(RD),BK,flame(BK),2)},
+ {c:2,id:"2.2",n:"Non-flammable, non-toxic gas",m:"Pressure is the hazard",e:"Fire extinguishers, nitrogen",svg:()=>dia(full(GN),BK,cyl(BK),2)},
+ {c:2,id:"2.3",n:"Toxic gas",m:"Poisonous if breathed in",e:"Chlorine, ammonia",svg:()=>dia(full(WH),BK,skull(BK),2)},
+ {c:3,id:"3",n:"Flammable liquid",m:"Gives off flammable vapour",e:"Paint, perfume, fuels",svg:()=>dia(full(RD),BK,flame(BK),3)},
+ {c:4,id:"4.1",n:"Flammable solid",m:"Catches fire easily",e:"Matches, sulphur",svg:()=>dia(stripes(RD,false),BK,flame(BK),4)},
+ {c:4,id:"4.2",n:"Spontaneously combustible",m:"Heats up and ignites by itself",e:"Oily rags, activated carbon",svg:()=>dia(halves(WH,RD),BK,flame(BK),4)},
+ {c:4,id:"4.3",n:"Dangerous when wet",m:"Gives off flammable gas with water",e:"Calcium carbide, sodium",svg:()=>dia(full(BL),BK,flame(BK),4)},
+ {c:5,id:"5.1",n:"Oxidizer",m:"Makes other things burn harder",e:"Pool chlorine, ammonium nitrate",svg:()=>dia(full(YE),BK,ox(BK),"5.1",BK)},
+ {c:5,id:"5.2",n:"Organic peroxide",m:"Unstable, can decompose",e:"Resin hardeners",svg:()=>dia(halves(RD,YE),BK,flame(BK),"5.2",BK)},
+ {c:6,id:"6.1",n:"Toxic",m:"Harmful if swallowed, breathed or touched",e:"Pesticides, cyanides",svg:()=>dia(full(WH),BK,skull(BK),6)},
+ {c:6,id:"6.2",n:"Infectious substance",m:"Can cause disease",e:"Category A cultures",svg:()=>dia(full(WH),BK,bio(BK),6)},
+ {c:7,id:"7-I",n:"Radioactive I-White",m:"Very low surface radiation",e:"Small sealed sources",svg:()=>dia(full(WH),BK,trefoil(BK)+txt("RADIOACTIVE",56,7,BK)+radBars(1),7)},
+ {c:7,id:"7-II",n:"Radioactive II-Yellow",m:"Higher radiation; shows transport index",e:"Medical isotopes",svg:()=>dia(halves(YE,WH),BK,trefoil(BK)+txt("RADIOACTIVE",56,7,BK)+radBars(2),7)},
+ {c:7,id:"7-III",n:"Radioactive III-Yellow",m:"Highest label category; shows transport index",e:"Radiography sources",svg:()=>dia(halves(YE,WH),BK,trefoil(BK)+txt("RADIOACTIVE",56,7,BK)+radBars(3),7)},
+ {c:7,id:"7E",n:"Fissile",m:"Fissile material; shows criticality index",e:"Nuclear fuel material",svg:()=>dia(full(WH),BK,txt("FISSILE",40,13,BK)+`<rect x="30" y="50" width="40" height="12" fill="none" stroke="${BK}" stroke-width="1.4"/>`,7)},
+ {c:8,id:"8",n:"Corrosive",m:"Destroys skin and metal",e:"Acids, alkalis, wet batteries",svg:()=>dia(halves(WH,BK),BK,corr(BK),8,WH)},
+ {c:9,id:"9",n:"Miscellaneous",m:"Other hazards in transport",e:"Dry ice, environmentally hazardous",svg:()=>dia(stripes(BK,true),BK,"",9)},
+ {c:9,id:"9A",n:"Lithium battery",m:"Fully regulated lithium batteries",e:"UN3480, UN3481, UN3090, UN3091",svg:()=>dia(stripes(BK,true),BK,batt(BK),9)}
+];
+const box=(w,h,inner)=>`<svg viewBox="0 0 ${w} ${h}" class="mk" aria-hidden="true">${inner}</svg>`;
+const MARKS=[
+ {mo:"Both",n:"Limited quantity mark",m:"Small inner packs shipped as limited quantity",svg:()=>box(100,100,`<polygon points="50,2 98,50 50,98 2,50" fill="${WH}" stroke="${BK}" stroke-width="2"/><polygon points="50,2 90,42 10,42" fill="${BK}"/><polygon points="10,58 90,58 50,98" fill="${BK}"/>`)},
+ {mo:"Air",n:"Limited quantity \"Y\" mark",m:"Limited quantity by air",svg:()=>box(100,100,`<polygon points="50,2 98,50 50,98 2,50" fill="${WH}" stroke="${BK}" stroke-width="2"/><polygon points="50,2 90,42 10,42" fill="${BK}"/><polygon points="10,58 90,58 50,98" fill="${BK}"/>`+`<text x="50" y="56" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18" fill="${BK}">Y</text>`)},
+ {mo:"Both",n:"Excepted quantities mark",m:"Very small quantities",svg:()=>{let h="";for(let i=0;i<10;i++)h+=`<rect x="${4+i*9.4}" y="4" width="4.7" height="6" fill="${i%2?RD:BK}"/><rect x="${4+i*9.4}" y="90" width="4.7" height="6" fill="${i%2?BK:RD}"/><rect x="4" y="${4+i*9.4}" width="6" height="4.7" fill="${i%2?RD:BK}"/><rect x="90" y="${4+i*9.4}" width="6" height="4.7" fill="${i%2?BK:RD}"/>`;return box(100,100,`<rect x="2" y="2" width="96" height="96" fill="${WH}" stroke="${BK}"/>${h}<text x="50" y="62" text-anchor="middle" font-family="Arial" font-weight="700" font-size="36" fill="${RD}">E</text>`);}},
+ {mo:"Both",n:"Environmentally hazardous / marine pollutant",m:"Harmful to the aquatic environment",svg:()=>box(100,100,`<polygon points="50,2 98,50 50,98 2,50" fill="${WH}" stroke="${BK}" stroke-width="2"/><path d="M30 64 L30 40 M30 46 L22 38 M30 50 L38 42" stroke="${BK}" stroke-width="3" fill="none"/><path d="M44 60 q10 -10 22 0 q-10 10 -22 0z M66 60 l8 -6 l0 12z" fill="${BK}"/><line x1="22" y1="66" x2="80" y2="66" stroke="${BK}" stroke-width="2"/>`)},
+ {mo:"Both",n:"Lithium battery mark",m:"Small lithium batteries (UN number shown)",svg:()=>{let h="";for(let x=0;x<130;x+=8)h+=`<polygon points="${x},0 ${x+4},0 ${x-6},10 ${x-10},10" fill="${RD}"/><polygon points="${x},90 ${x+4},90 ${x-6},100 ${x-10},100" fill="${RD}"/>`;return box(120,100,`<rect width="120" height="100" fill="${WH}"/>${h}<rect x="0" y="0" width="120" height="100" fill="none" stroke="${RD}" stroke-width="2"/><rect x="40" y="26" width="30" height="20" rx="2" fill="none" stroke="${BK}" stroke-width="2.4"/><rect x="70" y="32" width="4" height="8" fill="${BK}"/><path d="M48 30 l4 6 l-4 0 l4 6" stroke="${RD}" stroke-width="2" fill="none"/><text x="60" y="70" text-anchor="middle" font-family="Arial" font-weight="700" font-size="14" fill="${BK}">UN3481</text>`);}},
+ {mo:"Both",n:"Orientation arrows",m:"This way up, for liquids",svg:()=>box(100,100,`<rect x="2" y="2" width="96" height="96" fill="${WH}" stroke="${BK}"/><path d="M34 74 V34 M24 44 L34 26 L44 44 Z M66 74 V34 M56 44 L66 26 L76 44Z" stroke="${BK}" stroke-width="4" fill="${BK}"/><line x1="20" y1="82" x2="80" y2="82" stroke="${BK}" stroke-width="4"/>`)},
+ {mo:"Air",n:"Cargo Aircraft Only",m:"Not allowed on passenger aircraft",svg:()=>box(120,100,`<rect width="120" height="100" fill="${OR}"/><rect x="4" y="4" width="112" height="92" fill="none" stroke="${BK}" stroke-width="2"/><path d="M30 44 L90 40 L96 44 L90 48 L30 46Z M58 42 L50 26 L56 26 L70 42Z M58 46 L50 60 L56 60 L70 46Z M32 44 L26 34 L30 34 L38 43Z" fill="${BK}"/><text x="60" y="76" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="${BK}">CARGO AIRCRAFT</text><text x="60" y="88" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="${BK}">ONLY</text>`)},
+ {mo:"Air",n:"Magnetized material",m:"Strong magnetic field",svg:()=>box(120,100,`<rect width="120" height="100" fill="${BL}"/><path d="M38 30 v22 a12 12 0 0 0 24 0 v-22 h-8 v22 a4 4 0 0 1 -8 0 v-22z" fill="${WH}"/><circle cx="84" cy="44" r="12" fill="none" stroke="${WH}" stroke-width="2.4"/><path d="M84 34 l3 10 l-3 10 l-3 -10z" fill="${WH}"/><text x="60" y="88" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="${WH}">MAGNETIZED MATERIAL</text>`)},
+ {mo:"Air",n:"Keep away from heat",m:"For self-reactive goods and organic peroxides",svg:()=>box(120,100,`<rect width="120" height="100" fill="${WH}" stroke="${RD}" stroke-width="3"/><circle cx="60" cy="38" r="10" fill="${RD}"/>${[0,45,90,135,180,225,270,315].map(a=>`<line x1="${60+15*Math.cos(a*Math.PI/180)}" y1="${38+15*Math.sin(a*Math.PI/180)}" x2="${60+21*Math.cos(a*Math.PI/180)}" y2="${38+21*Math.sin(a*Math.PI/180)}" stroke="${RD}" stroke-width="2.4"/>`).join("")}<text x="60" y="82" text-anchor="middle" font-family="Arial" font-weight="700" font-size="9" fill="${BK}">KEEP AWAY FROM HEAT</text>`)},
+ {mo:"Air",n:"Cryogenic liquid",m:"Refrigerated liquefied gases",svg:()=>box(120,100,`<rect width="120" height="100" fill="${GN}"/>${[0,60,120].map(a=>`<line x1="${60-14*Math.cos(a*Math.PI/180)}" y1="${38-14*Math.sin(a*Math.PI/180)}" x2="${60+14*Math.cos(a*Math.PI/180)}" y2="${38+14*Math.sin(a*Math.PI/180)}" stroke="${WH}" stroke-width="3"/>`).join("")}<text x="60" y="80" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10" fill="${WH}">CRYOGENIC LIQUID</text>`)},
+ {mo:"Sea",n:"Elevated temperature mark",m:"Transported hot (liquids 100 °C and above, solids 240 °C and above)",svg:()=>box(100,100,`<polygon points="50,6 96,92 4,92" fill="${WH}" stroke="${RD}" stroke-width="5"/><rect x="46" y="34" width="8" height="34" rx="4" fill="${RD}"/><circle cx="50" cy="72" r="8" fill="${RD}"/>`)},
+ {mo:"Sea",n:"Fumigation warning mark",m:"Container under fumigation",svg:()=>box(120,100,`<rect width="120" height="100" fill="${WH}" stroke="${BK}" stroke-width="2"/><text x="60" y="20" text-anchor="middle" font-family="Arial" font-weight="700" font-size="11" fill="${BK}">DANGER</text><circle cx="60" cy="40" r="8" fill="${BK}"/><circle cx="57" cy="39" r="2" fill="${WH}"/><circle cx="63" cy="39" r="2" fill="${WH}"/><g stroke="${BK}" stroke-width="2.4"><line x1="48" y1="50" x2="72" y2="58"/><line x1="72" y1="50" x2="48" y2="58"/></g><text x="60" y="76" text-anchor="middle" font-family="Arial" font-size="8" fill="${BK}">THIS UNIT IS UNDER</text><text x="60" y="88" text-anchor="middle" font-family="Arial" font-size="8" fill="${BK}">FUMIGATION</text>`)}
+];
+const CLS=["Explosives","Gases","Flammable liquids","Flammable solids","Oxidizers","Toxic & infectious","Radioactive","Corrosives","Miscellaneous"];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function labelsHTML(compact){return CLS.map((cn,i)=>{const L=LABELS.filter(l=>l.c===i+1);return `<div class="lg-cls"><div class="lg-ch"><span class="lg-n">${i+1}</span>${esc(cn)}</div><div class="lg-row">${L.map(l=>`<figure class="lg-card">${l.svg()}<figcaption><b>${esc(l.n)}</b>${compact?"":`<span>${esc(l.m)}</span><i>e.g. ${esc(l.e)}</i>`}</figcaption></figure>`).join("")}</div></div>`;}).join("");}
+function marksHTML(compact){return ["Both","Air","Sea"].map(mo=>`<div class="lg-mo"><div class="lg-mh">${mo==="Both"?"Air and sea":mo==="Air"?"Air only":"Sea only"}</div><div class="lg-row">${MARKS.filter(m=>m.mo===mo).map(m=>`<figure class="lg-card mk-card">${m.svg()}<figcaption><b>${esc(m.n)}</b>${compact?"":`<span>${esc(m.m)}</span>`}</figcaption></figure>`).join("")}</div></div>`).join("");}
+return {LABELS,MARKS,labelsHTML,marksHTML};
+})();
+
+const RICONS=(()=>{
+const S=(t,body)=>`<svg viewBox="0 0 52 52" class="bic" role="img"><title>${t}</title>${body}</svg>`;
+const doc=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2.5" class="fp ib"/>`;
+const tick=(cx,cy,r)=>`<circle cx="${cx}" cy="${cy}" r="${r}" class="fb"/><path d="M${cx-r*0.5} ${cy} l${r*0.35} ${r*0.38} l${r*0.65} -${r*0.75}" class="iw"/>`;
+const boxL=(x,y,w,h,lab)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" class="fk ib"/><line x1="${x}" y1="${y+h*0.3}" x2="${x+w}" y2="${y+h*0.3}" class="ib thin"/>${lab?`<rect x="${x+w/2-4.5}" y="${y+h*0.48}" width="9" height="9" transform="rotate(45 ${x+w/2} ${y+h*0.48+4.5})" class="fp sr"/>`:""}`;
+return {
+shipper:[
+ S("SDS section 14 with magnifier",`${doc(8,5,28,36)}<line x1="13" y1="13" x2="31" y2="13" class="ib"/><line x1="13" y1="19" x2="27" y2="19" class="sm"/><rect x="12" y="24" width="15" height="8" rx="2" class="fa"/><text x="19.5" y="30.5" text-anchor="middle" class="tx">14</text><circle cx="35" cy="34" r="8" class="fc sr w25"/><line x1="41" y1="40" x2="47" y2="46" class="sr w3"/>`),
+ S("Labelled box, signed form, trained badge",`${boxL(4,18,24,22,1)}${doc(30,8,18,24)}<line x1="33" y1="14" x2="45" y2="14" class="sm"/><line x1="33" y1="19" x2="45" y2="19" class="sm"/><path d="M33 27 q3 -4 5 0 t5 -1" class="ib"/>${tick(42,40,7)}`),
+ S("Battery at 30% with UN 38.3 tick",`<rect x="5" y="16" width="32" height="18" rx="3" class="fp ib w22"/><rect x="37" y="21" width="4" height="8" rx="1" class="fb"/><rect x="8" y="19" width="9" height="12" rx="1.5" class="fa"/><text x="27" y="29" text-anchor="middle" class="tx">30%</text><rect x="20" y="38" width="28" height="11" rx="5.5" class="fr"/><text x="34" y="46" text-anchor="middle" class="tw">38.3 ✓</text>`)],
+warehouse:[
+ S("Box handled by trained staff",`${boxL(5,22,26,22,1)}<circle cx="40" cy="14" r="6" class="fb"/><path d="M30 34 q10 -12 20 0 v4 h-20z" class="fb"/>${tick(41,42,6)}`),
+ S("Incompatible boxes kept apart",`${boxL(3,20,18,18,1)}${boxL(31,20,18,18,1)}<path d="M23 24 l6 10 M29 24 l-6 10" class="sr w3"/><line x1="3" y1="44" x2="49" y2="44" class="sm"/>`),
+ S("Container with signed packing certificate",`<rect x="3" y="14" width="32" height="26" rx="2" class="fc ib"/>${[9,15,21,27].map(x=>`<line x1="${x}" y1="17" x2="${x}" y2="37" class="sm"/>`).join("")}${doc(30,20,18,24)}<path d="M33 37 q3 -4 5 0 t5 -1" class="ib"/>${tick(44,14,6)}`)],
+forwarder:[
+ S("Checklist matched to package",`${doc(5,6,22,32)}${[13,20,27].map(y=>`<path d="M9 ${y} l2 2 l4 -4" class="ib"/><line x1="17" y1="${y}" x2="24" y2="${y}" class="sm"/>`).join("")}${boxL(30,22,18,18,1)}<path d="M27 30 h3" class="sr w25"/>`),
+ S("Magnifier finds hidden DG",`${boxL(4,16,26,24,0)}<text x="17" y="35" text-anchor="middle" class="ts">PARTS</text><circle cx="34" cy="24" r="10" class="fc sr w25"/><rect x="30" y="20" width="8" height="8" transform="rotate(45 34 24)" class="fp sr"/><line x1="41" y1="31" x2="48" y2="38" class="sr w3"/>`),
+ S("Carrier acceptance confirmed",`<rect x="14" y="4" width="24" height="42" rx="4" class="fp ib w22"/><line x1="22" y1="40" x2="30" y2="40" class="ib"/>${tick(26,21,8)}`),
+ S("Documents kept for audit",`<path d="M5 14 h14 l4 4 h24 v26 h-42z" class="fa ib"/>${doc(12,10,22,14)}<line x1="16" y1="15" x2="30" y2="15" class="sm"/><line x1="5" y1="22" x2="47" y2="22" class="ib"/>`)],
+carrier:[
+ S("Acceptance check on a clipboard",`${doc(9,8,26,36)}<rect x="16" y="5" width="12" height="6" rx="2" class="fb"/>${[18,25,32].map(y=>`<path d="M13 ${y} l2 2 l4 -4" class="ib"/><line x1="21" y1="${y}" x2="31" y2="${y}" class="sm"/>`).join("")}${tick(39,38,7)}`),
+ S("Hold loaded with goods kept apart",`<path d="M3 30 q0 -14 23 -14 q23 0 23 14 v4 h-46z" class="fc ib"/>${boxL(9,24,10,10,1)}${boxL(33,24,10,10,1)}<path d="M24 25 l4 8 M28 25 l-4 8" class="sr w2"/>`),
+ S("Plane and ship informed: NOTOC and manifest",`<path d="M4 16 L28 14 L31 16 L28 18 L4 17Z M15 15 L11 8 L14 8 L20 15Z M15 17 L11 23 L14 23 L20 17Z" class="fb"/><path d="M4 38 h28 l-4 8 h-20z" class="fb"/><rect x="12" y="30" width="10" height="8" class="fb"/>${doc(34,14,14,20)}<line x1="37" y1="20" x2="45" y2="20" class="sm"/><line x1="37" y1="25" x2="45" y2="25" class="sm"/>`)],
+consignee:[
+ S("Import permit with approval stamp",`${doc(6,5,26,38)}<line x1="11" y1="13" x2="27" y2="13" class="ib"/><line x1="11" y1="19" x2="25" y2="19" class="sm"/><line x1="11" y1="24" x2="23" y2="24" class="sm"/><circle cx="36" cy="34" r="10" class="fc sr w25"/><text x="36" y="37" text-anchor="middle" class="tr">OK</text>`),
+ S("Warehouse with marked DG area",`<path d="M3 20 L26 6 L49 20 V46 H3Z" class="fc ib"/><rect x="9" y="28" width="16" height="18" class="fp ib"/><rect x="31" y="27" width="11" height="11" transform="rotate(45 36.5 32.5)" class="fp sr"/>`),
+ S("Sharing local rules with the shipper",`<path d="M4 8 h26 v16 h-16 l-6 6 v-6 h-4z" class="fc ib"/><line x1="9" y1="14" x2="25" y2="14" class="sm"/><line x1="9" y1="19" x2="21" y2="19" class="sm"/><path d="M48 24 h-24 v16 h14 l6 6 v-6 h4z" class="fp sr"/><line x1="29" y1="30" x2="43" y2="30" class="sm"/><line x1="29" y1="35" x2="39" y2="35" class="sm"/>`)]};
+})();
+
+{
+const ROLES=[
+ {key:"shipper",k:"Shipper",i:"ti-building-factory-2",t:"Shipper / manufacturer",l:["Classifies the goods and provides the SDS (section 14)","Packs, marks, labels and signs the declaration, using trained staff","For batteries: UN 38.3 test summary, state of charge and battery type"]},
+ {key:"warehouse",k:"Warehouse",i:"ti-package",t:"Warehouse / packer",l:["Packs, loads and stores DG with trained staff","Segregates incompatible classes and checks for damage and leaks","Signs the container packing certificate (sea)"]},
+ {key:"forwarder",k:"Forwarder",i:"ti-clipboard-check",t:"Freight forwarder",l:["Checks documents against the packages before hand-over","Spots undeclared or mis-declared DG in general cargo","Gets airline or shipping line acceptance before confirming the booking","Keeps copies of documents for audit"]},
+ {key:"carrier",k:"Carrier",i:"ti-plane",t:"Airline / shipping line",l:["Acceptance check of packages and documents","Loading and segregation","Informs the captain: NOTOC by air, DG manifest by sea"]},
+ {key:"consignee",k:"Consignee",i:"ti-building-warehouse",t:"Consignee / importer",l:["Checks import permits before dispatch","Arranges DG-approved receiving, storage and handling","Shares local permit or labelling rules with the shipper"]}];
+const CHECKS=[
+ {i:"ti-book",t:"Editions in force",d:"Air: IATA DGR 67th edition (2026), based on the ICAO Technical Instructions 2025–2026. Sea: IMDG Code amendment 42-24, mandatory since 1 January 2026; amendment 43-26 can be used from 2027 and becomes mandatory in 2028."},
+ {i:"ti-world",t:"Variations",d:"By air, countries (State variations) and airlines (operator variations) can add stricter rules. Always check the variations for the route and the airline."},
+ {i:"ti-alert-triangle",t:"Emergency response",d:"Keep a 24-hour emergency contact on the documents. By sea, the EmS emergency schedules apply. If a package is damaged or leaking: stop, isolate, follow the emergency procedure and do not load."},
+ {i:"ti-lock",t:"Security",d:"Some DG, such as certain explosives, toxic and infectious substances and radioactive material, are \"high consequence\" goods that need a security plan. Restrict access and report anything suspicious."},
+ {i:"ti-truck-delivery",t:"Courier and express",d:"Express couriers accept DG only from approved shippers, often with an IATA-trained person on site, and accept fewer DG types than the regulations allow. Check their acceptance list first."},
+ {i:"ti-battery-2",t:"Batteries at booking",d:"Forwarders and lines increasingly require any batteries to be declared at booking, with SDS and UN 38.3 test summary, even when the batteries are not regulated as DG."},
+ {i:"ti-map-pin",t:"Importing country",om:true,d:"Each importing country sets its own rules on top of the transport regulations. Hazardous chemicals often need an import permit or licence from the national environment or chemicals authority, and the importer may need its own permit to store and handle them. Explosives, radioactive material and some other goods need approval from their own competent authority. Customs may ask for these permits before clearance, so check the requirements with your clearing agent before dispatch."}];
+const ch=document.getElementById("chain"),rd=document.getElementById("rdet"),ct=document.getElementById("ctiles"),cd=document.getElementById("cdet");
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+ch.innerHTML=ROLES.map((r,i)=>`${i?'<span class="car" aria-hidden="true">›</span>':""}<button type="button" class="cst" role="tab" data-i="${i}" aria-selected="${i===0}"><i class="ti ${r.i}" aria-hidden="true"></i>${e(r.k)}</button>`).join("");
+const showR=i=>{const r=ROLES[i],ic=(typeof RICONS!=="undefined"&&RICONS[r.key])||[];rd.innerHTML=`<b>${e(r.t)}</b><ul class="bl">${r.l.map((x,j)=>`<li>${ic[j]||""}<span>${e(x)}</span></li>`).join("")}</ul>`;ch.querySelectorAll(".cst").forEach(b=>b.setAttribute("aria-selected",String(+b.dataset.i===i)));};
+ch.querySelectorAll(".cst").forEach(b=>b.onclick=()=>showR(+b.dataset.i));showR(0);
+ct.innerHTML=CHECKS.map((c,i)=>`<button type="button" class="ctl${c.om?" om":""}" data-i="${i}" aria-expanded="false"><i class="ti ${c.i}" aria-hidden="true"></i>${e(c.t)}</button>`).join("");
+ct.querySelectorAll(".ctl").forEach(b=>b.onclick=()=>{const i=+b.dataset.i,open=b.getAttribute("aria-expanded")==="true";
+  ct.querySelectorAll(".ctl").forEach(x=>x.setAttribute("aria-expanded","false"));
+  if(open){cd.hidden=true;return;}b.setAttribute("aria-expanded","true");cd.hidden=false;cd.innerHTML=`<b>${e(CHECKS[i].t)}</b>${e(CHECKS[i].d)}`;});
+/* fold sections */
+const SETS={};
+document.querySelectorAll(".fsec").forEach(sec=>{const btn=sec.querySelector(".ftog"),body=sec.querySelector(".fbody");
+  const set=o=>{body.hidden=!o;btn.setAttribute("aria-expanded",String(o));btn.textContent=o?"Hide ▾":"Show ▸";if(o&&sec.id==="tree"&&typeof update==="function"&&typeof root!=="undefined")requestAnimationFrame(()=>update(root));};
+  set(false);SETS[sec.id]=set;btn.onclick=()=>{set(body.hidden);syncAll();};});
+const fa=document.getElementById("foldall");
+function syncAll(){if(!fa)return;const allOpen=[...document.querySelectorAll(".fsec .fbody")].every(b=>!b.hidden);fa.textContent=allOpen?"Close all sections":"Open all sections";fa.setAttribute("aria-pressed",String(allOpen));}
+if(fa)fa.onclick=()=>{const allOpen=fa.getAttribute("aria-pressed")==="true";Object.values(SETS).forEach(f=>f(!allOpen));syncAll();};
+window.dgOpen=id=>{if(SETS[id])SETS[id](true);syncAll();};
+syncAll();
+}
+
+{document.getElementById("lg-labs").innerHTML=DGL.labelsHTML(true);document.getElementById("lg-marks").innerHTML=DGL.marksHTML(true);}
+
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e49f13dbbed34edd861a58d664ea73f9"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
