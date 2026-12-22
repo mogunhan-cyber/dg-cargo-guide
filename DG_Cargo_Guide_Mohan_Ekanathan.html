@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!-- Home links: back to Mohan Ekanathan's home page -->
 <style>.mh-home{display:flex;justify-content:flex-end;gap:16px;max-width:1240px;margin:0 auto;padding:8px clamp(12px,3vw,32px) 0;font:500 13px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:inherit}.mh-home a{color:inherit;opacity:.85;text-decoration:none;white-space:nowrap}.mh-home a:hover,.mh-home a:focus-visible{opacity:1;text-decoration:underline}@media print{.mh-home{display:none}}</style>
 <nav class="mh-home" aria-label="Site"><a href="https://mogunhan-cyber.github.io/mohan-ekanathan/">🏠 Home</a><a href="https://mogunhan-cyber.github.io/mohan-ekanathan/#projects">Other guides</a></nav>
@@ -613,7 +613,7 @@ aside .tbtn{margin-top:6px}
       <div class="rt-kid"><div class="m">Courier &amp; post</div><b>Carrier limits</b><span>Express couriers and postal services accept less than the regulations allow.</span></div>
     </div>
   </div>
-  <p class="keymsg"><b>Key message:</b> classify once, then follow the rulebook for the mode. The same item can be accepted by sea and forbidden by air. This guide covers <b>air</b> and <b>sea</b>, based on the IATA DGR 67th edition (2026) and IMDG Code amendment 42-24.</p>
+  <p class="keymsg"><b>Key message:</b> classify once, then follow the rulebook for the mode. The same item can be accepted by sea and forbidden by air. This guide covers <b>air</b> and <b>sea</b>, based on the IATA DGR 68th edition (2027) and IMDG Code amendment 42-24.</p>
 </div>
 </section>
 
@@ -691,6 +691,7 @@ aside .tbtn{margin-top:6px}
 </section>
 <footer>
   <div class="legal">
+<p class="qa-link" style="margin:0 0 10px"><a href="qa-report.pdf" target="_blank" rel="noopener">Quality assurance report (PDF, 22 December 2026) ↗</a>: what was tested, what was fixed and what a certified DG person should still confirm.</p>
     <p class="cav"><b>Disclaimer</b></p>
     <p>This guide is provided for general educational and awareness purposes only. It is not a dangerous goods classification, a shipper's declaration, a carrier acceptance check or a substitute for training and certification required under the applicable regulations.</p>
     <p>Class descriptions, examples, air and sea status summaries, checks and red flags are simplified examples. Acceptance, quantity limits, packing instructions, labels and documents depend on the exact UN number, the packing group, the operator and State variations, and the edition of the regulations in force on the day of shipment.</p>
@@ -719,7 +720,7 @@ const data={"name":"Dangerous goods","children":[
  D("1.3 Fire, minor blast","Mostly forbidden","Allowed, strict stowage","Main risk is fire, with minor blast or projection.",[Y("Propellants","Some rocket and gun propellants and large display fireworks.")]),
  D("1.4 Minor hazard","1.4S often allowed","Allowed","Small effects that stay inside the package. 1.4S is the mildest group and is often accepted on aircraft.",[
   Y("Cartridges & safety fuses","Small-arms cartridges, safety fuses, some signal devices.",[K("Compatibility group checked","The letter after the division decides which explosives may travel together.")]),
-  Y("Consumer fireworks","Usually 1.4G.",[F("Fireworks sent as general cargo","both","Undeclared pyrotechnics are a common cause of fires. Ask what is inside every box marked 'samples'.")])]),
+  Y("Consumer fireworks","Usually 1.4G (UN0336), which is cargo aircraft only by air; only 1.4S fireworks (UN0337) can go on passenger aircraft.",[F("Fireworks sent as general cargo","both","Undeclared pyrotechnics are a common cause of fires. Ask what is inside every box marked 'samples'.")],{air:"1.4G: cargo aircraft only",sea:"Allowed"})]),
  D("1.5 Very insensitive","Forbidden","Allowed, strict stowage","Mass explosion hazard, but very unlikely to start.",[Y("Blasting agents","Some bulk blasting agents used in mining.")]),
  D("1.6 Extremely insensitive","Forbidden","Allowed, strict stowage","Articles with negligible chance of accidental initiation.")]},
 {"name":"2. Gases","note":"Compressed, liquefied, dissolved or refrigerated gases, including aerosols.","children":[
@@ -770,7 +771,7 @@ const data={"name":"Dangerous goods","children":[
  Y("Env. hazardous","UN3077 (solid) and UN3082 (liquid). Harmful to water life. By sea, packs of 5 L / 5 kg or less per single or inner packaging are exempt (SP375).",[F("Marine pollutant mark missing","sea","Sea shipments need the marine pollutant mark, even when the goods are in another class, unless each single or inner packaging is 5 L / 5 kg or less.")],{pg:"PG III",air:"Allowed",sea:"Marine pollutant mark"}),
  Y("Airbags & life-saving appliances","Airbag modules and seatbelt pretensioners (UN3268), self-inflating life rafts and life jackets (UN2990).",null,{air:"Allowed",sea:"Allowed"}),
  Y("Sodium-ion batteries","New in Class 9: UN3551 on their own, UN3552 packed with or inside equipment.",null,{air:"Allowed with limits",sea:"Allowed"}),
- Y("Vehicles & engines","UN3166 for fuel-powered vehicles and engines (including hybrid entries). Since 2025, lithium battery vehicles are UN3556 (ion) or UN3557 (metal), sodium-ion vehicles UN3558; UN3171 is only for other batteries such as lead-acid.",null,{air:"Allowed, conditions",sea:"Allowed, conditions"}),
+ Y("Vehicles & engines","UN3166 for vehicles powered by flammable liquid or gas, including hybrids. Engines and machinery shipped on their own use UN3528 (flammable liquid, Class 3), UN3529 (flammable gas, Class 2.1) or UN3530 (Class 9). Since 2025, lithium battery vehicles are UN3556 (ion) or UN3557 (metal), sodium-ion vehicles UN3558; UN3171 is only for other batteries such as lead-acid.",null,{air:"Allowed, conditions",sea:"Allowed, conditions"}),
  Y("Magnetized material","Only an air hazard: strong magnetic fields can affect aircraft compasses.",null,{air:"Regulated",sea:"Not regulated"})]}
 ]};
 (function clean(n){if(n.children==null)delete n.children;else n.children.forEach(clean);})(data);
@@ -811,7 +812,6 @@ let selected=root;
 function pathOf(d){return d.ancestors().reverse().map(a=>a.data.name).join(" › ");}
 /* Slim details: click a step or check to show a short note inside its box */
 let openStage=null;
-const TPLMAP={"Cargo data sheet":["01_Cargo_Data_Sheet.docx"],"Choose transport equipment":["16_Equipment_Selection_Guide.docx"],"Lessons learned":["17_Move_Cost_and_KPI.xlsx"],"Overload & exceptional-load check":["09_Axle_Group_Utilisation.xlsx"],"Stability, tipping & lashing calc":["08_Stability_Tipping_Calculator.xlsx","02_Load_Lashing_Calculation.docx"],"Engineering review & approval":["07_Review_Comment_Tracker.xlsx","10_Engineering_Pack_Register.xlsx"],"Transport & lashing drawings":["03_Transport_Drawing.docx","04_Lashing_Drawing.docx"],"Route survey":["14_Route_Survey_Extended_TEMPLATE.docx"],"Overhead line clearances":["11_Overhead_Line_Crossing_Checklist.docx"],"TEP & hazard assessment":["TEP_Transport_Execution_Plan_TEMPLATE.docx","HEMP_Risk_Assessment_TEMPLATE.docx"],"Lashing survey & loaded height":["MWS_Lashing_Survey_Report_TEMPLATE.docx"],"Go / no-go & toolbox talk":["12_Pre_Move_Walkdown_Checklist.docx","13_Toolbox_Talk_Minutes.docx"],"Journey management & daily log":["09_Convoy_Daily_Log.docx"],"Delivery report & close-out":["10_Delivery_Closeout_Report.docx"],"Breakdown & tyre failure":["15_Contingency_Plan_Drill_Card.docx"],"Reload, overweight & transfer":["15_Contingency_Plan_Drill_Card.docx"],"Permits":["18_Permit_and_VOC_Register.docx"],"Sandstorm & high wind":["15_Contingency_Plan_Drill_Card.docx"],"Incident escalation":["15_Contingency_Plan_Drill_Card.docx"]};
 function chipsOf(d){return d.mid&&d.data.pg?[{f:d.data.pg,l:d.data.pg}]:[];}
 function slim(note){if(!note)return "";let s=note.trim();if(s.length>260){s=s.slice(0,260);s=s.slice(0,s.lastIndexOf(" "))+"…";}return s;}
 function wrap(s,n){const out=[];let line="";s.split(/\s+/).forEach(w=>{if((line+" "+w).trim().length>n&&line){out.push(line);line=w;}else line=(line+" "+w).trim();});if(line)out.push(line);return out;}
@@ -1009,7 +1009,7 @@ const UNL=[
 ["3480","Lithium ion batteries (on their own)","Lithium batteries",{li_pack:"alone",li_chem:"ion"}],["3481","Lithium ion batteries with or in equipment","Lithium batteries",{li_chem:"ion"}],
 ["3090","Lithium metal batteries (on their own)","Lithium batteries",{li_pack:"alone",li_chem:"metal"}],["3091","Lithium metal batteries with or in equipment","Lithium batteries",{li_chem:"metal"}],
 ["1845","Dry ice (carbon dioxide, solid)","Dry ice (UN1845)"],["3077","Environmentally hazardous substance, solid","Env. hazardous"],["3082","Environmentally hazardous substance, liquid","Env. hazardous"],
-["3166","Vehicle or engine, fuel powered","Vehicles & engines"],["3171","Battery-powered vehicle, non-lithium (e.g. lead-acid)","Vehicles & engines"],["3556","Vehicle, lithium ion battery powered","Vehicles & engines"],["3557","Vehicle, lithium metal battery powered","Vehicles & engines"],["3551","Sodium-ion batteries","Sodium-ion batteries"],["3552","Sodium-ion batteries with or in equipment","Sodium-ion batteries"],["2807","Magnetized material","Magnetized material"],
+["3166","Vehicle, flammable liquid or gas powered","Vehicles & engines"],["3530","Engine or machinery, internal combustion","Vehicles & engines"],["3171","Battery-powered vehicle, non-lithium (e.g. lead-acid)","Vehicles & engines"],["3556","Vehicle, lithium ion battery powered","Vehicles & engines"],["3557","Vehicle, lithium metal battery powered","Vehicles & engines"],["3551","Sodium-ion batteries","Sodium-ion batteries"],["3552","Sodium-ion batteries with or in equipment","Sodium-ion batteries"],["2807","Magnetized material","Magnetized material"],
 ["1993","Flammable liquid, n.o.s.","Other flammable liquids"],["2924","Flammable liquid, corrosive, n.o.s.","Other flammable liquids"],["1307","Xylenes","Other flammable liquids"],["1294","Toluene","Other flammable liquids"],
 ["1268","Petroleum distillates, n.o.s.","Fuels"],["1267","Petroleum crude oil","Fuels"],["1230","Methanol (also toxic)","Perfumes & alcohols"],["1219","Isopropanol","Perfumes & alcohols"],["1139","Coating solution","Paints, inks & adhesives"],
 ["1971","Natural gas / methane, compressed","Fuel & process gases"],["1001","Acetylene, dissolved","Fuel & process gases"],["1049","Hydrogen, compressed","Fuel & process gases"],
@@ -1101,8 +1101,8 @@ function hazard(n,mode){
   else if(c===7&&n.custom)out.push("Radioactive label of the category on your documents (I-White, II-Yellow or III-Yellow); none for excepted packages");
   else if(c===7){const cat=catOf(n);out.push(cat?`Radioactive ${cat.replace("Category ","")} label, filled in with contents and activity${/Yellow/.test(cat)?" and the transport index (TI)":""}`:"No radioactive label for excepted packages: UN number on the package");}
   else if(isLi(n)){const Lb=li(n);
-    if(Lb.small&&Lb.alone&&mode==="air")out.push("Class 9 lithium battery label: small batteries shipped on their own by air no longer have a small-battery (Section II) relief since 2022");
-    else if(Lb.small)out.push("Lithium battery mark (red hatched border, battery symbol and UN number); no Class 9 label for small batteries"+(Lb.alone?"":". A few small batteries installed in equipment may not even need the mark: check the packing instruction"),"The old mark with a telephone number is accepted only until 31 December 2026; from 2027 the mark carries no phone number");
+    if(Lb.alone&&mode==="air")out.push(Lb.large?"Class 9 lithium battery label (stripes with battery symbol)":"Class 9 lithium battery label, whatever the battery size: batteries shipped on their own by air lost the small-battery (Section II) relief in 2022",...(Lb.large?[]:[Lb.small?"Lithium battery mark as well (Section IB)":"If the batteries are small (Section IB), the lithium battery mark as well"]));
+    else if(Lb.small)out.push("Lithium battery mark (red hatched border, battery symbol and UN number); no Class 9 label for small batteries"+(Lb.alone?"":". A few small batteries installed in equipment may not even need the mark: check the packing instruction"),"Use the current mark without a telephone number: the old mark with a phone number could only be used until 31 December 2026");
     else if(Lb.large)out.push("Class 9 lithium battery label (stripes with battery symbol)");
     else out.push("Large batteries: Class 9 lithium battery label","Small batteries: lithium battery mark instead of the label");}
   else if(c===9){if(has(n,/Env\./))out.push("Class 9 label (black and white stripes)",mode==="sea"?"Marine pollutant mark (fish and tree)":"Environmentally hazardous substance mark (fish and tree)");
@@ -1123,7 +1123,7 @@ function marks(n,mode){
   if(has(n,/Dry ice/))m.push("Net quantity of dry ice in kg on the package");
   if(mode==="air"&&(a.air_ac==="cao"||/cargo aircraft only/i.test(status(n,"air")||"")))m.push("Cargo Aircraft Only label next to the hazard label");
   if(q==="lq")m.push(mode==="air"?"Limited quantity mark with \"Y\" in the centre":"Limited quantity mark (black and white diamond); container marked for limited quantities");
-  if(mode==="sea"&&q!=="lq"&&!(isLi(n)&&li(n).small))m.push("Container placards on all four sides");
+  if(mode==="sea"&&q!=="lq"&&!(isLi(n)&&li(n).small)&&!has(n,/Category B/))m.push("Container placards on all four sides");
   if(mode==="sea"&&(a.sea_mp==="yes"||has(n,/Env\./)))m.push("Marine pollutant mark on packages and on all four sides of the container, unless each single or inner packaging holds 5 L / 5 kg or less (then the marine pollutant rules do not apply)"+(has(n,/Env\./)?". For UN3077/UN3082 such small packs are not subject to the IMDG Code at all (SP375)":""));
   if(mode==="sea"&&a.sea_mp==="unsure")m.push("Marine pollutant: confirm from the SDS before marking");
   return m;
@@ -1152,11 +1152,13 @@ function docs(n,mode){
     if(q==="eq")d.push("No Shipper's Declaration; the air waybill states \"Dangerous goods in excepted quantities\" and the number of packages");
     else if(has(n,/Category B/))d.push("No Shipper's Declaration for UN3373; the air waybill names it as \"UN3373 Biological substance, Category B\"");
     else if(has(n,/Dry ice/))d.push("No Shipper's Declaration when dry ice is the only DG; the air waybill shows UN1845, the number of packages and the net kg");
+    else if(has(n,/Magnetized/))d.push("No Shipper's Declaration for magnetized material; the air waybill names it \"Magnetized material\" with the number of packages (no UN number needed)");
     else if(isLi(n)){const Lb=li(n);d.push(Lb.alone?"Shipper's Declaration for Dangerous Goods, signed by a trained person (needed for batteries on their own, small or large)":Lb.small?`No Shipper's Declaration for small batteries (Section II of PI ${Lb.pi}); the air waybill carries the lithium battery statement`:Lb.large?"Shipper's Declaration for Dangerous Goods, signed by a trained person":"Large batteries: Shipper's Declaration. Small batteries: air waybill statement only");d.push("UN 38.3 test summary and SDS ready: forwarders and airlines often ask for them at booking");}
     else d.push("Shipper's Declaration for Dangerous Goods, completed and signed by a trained person"+(q==="lq"?", showing \"Ltd Qty\"":""),"Air waybill handling information: \"Dangerous goods as per attached Shipper's Declaration\"");
-    d.push(has(n,/Category B/)||q==="eq"?"Airline acceptance of the packaging and air waybill wording":"Acceptance check by the airline or its agent; the airline issues the NOTOC to the captain");
+    d.push(has(n,/Category B|Magnetized/)||q==="eq"||(isLi(n)&&!li(n).alone&&li(n).small)?"Airline acceptance of the package and the air waybill wording":"Acceptance check by the airline or its agent; the airline issues the NOTOC to the captain");
     d.push("Check State and operator variations for the countries and airline on the route: they can be stricter than the DGR");
   }else{
+    if(has(n,/Category B/)){d.push("UN3373 packed to P650 is not subject to the other IMDG Code requirements (special provision 319): no DG declaration, packing certificate or placards needed","Confirm with the shipping line at booking: some lines still ask for UN3373 to be shown");return d;}
     if(isLi(n)&&li(n).small)d.push("Small batteries can use the IMDG special provision for small lithium batteries: lithium battery mark, and most other IMDG requirements do not apply. Confirm with the line.");
     if(isLi(n)||has(n,/Sodium/))d.push("Declare the batteries at booking with SDS and UN 38.3 test summary: many forwarders and lines now require this even when the batteries are not regulated");
     d.push("Dangerous goods declaration (IMO multimodal DG form or the carrier's equivalent), signed by a trained person"+(q==="lq"?", marked \"Limited quantity\"":q==="eq"?", stating \"Dangerous goods in excepted quantities\"":"")+(WZ.a.sea_mp==="yes"?" and \"Marine pollutant\"":""),
@@ -1176,6 +1178,8 @@ function answers(n,mode){
   if(isLi(n)){const L=li(n);r.unshift(mode==="air"?`${L.un} · packing instruction ${L.pi}`:`${L.un} · IMDG P903`);}
   return r;
 }
+function forbLines(st,mode){if(mode!=="air")return null;if(/^forbidden$/i.test(st))return ["Forbidden on passenger and cargo aircraft under the normal rules","Only possible with an exemption or approval from the authorities of the countries involved, arranged well before the move","Plan the move by sea or road instead, and confirm the exact UN number entry"];
+  if(/^almost always forbidden$/i.test(st))return ["Most toxic gases are forbidden on all aircraft; the few permitted entries are cargo aircraft only","Check the entry for the exact UN number before you book","Plan sea or road for most toxic gases"];return null;}
 function card(n,mode){
   const st=status(n,mode)||"Check the rules for the UN number",no=/forbidden|cargo aircraft only/i.test(st)&&!/some|often|mostly/i.test(st)&&WZ.a.air_ac==="pax"||(/^forbidden$/i.test(st));
   const w=watch(n,mode),wr=warns(n,mode),an=answers(n,mode);
@@ -1185,17 +1189,17 @@ function card(n,mode){
    ${n.custom?`<section class="ent"><h4>Based on the details you entered</h4><ul><li>UN${esc(WZ.un[0])} · Class ${esc(n.cd)} · ${n.pg?esc(n.pg):"no packing group"}${n.sub?" · subsidiary hazard "+esc(n.sub):""}</li><li>Check these match section 14 of the SDS and the current DG list.</li></ul></section>`:""}
    ${wr.length?`<section class="wr"><h4>Action needed</h4><ul>${wr.map(x=>`<li class="flag">${esc(x)}</li>`).join("")}</ul></section>`:""}
    ${an.length?`<section><h4>Your answers</h4><ul>${li_(an)}</ul></section>`:""}
-   <section><h4>Labels</h4><ul>${li_(hazard(n,mode))}</ul></section>
+   ${forbLines(st,mode)?`<section class="wr"><h4>Not accepted by air</h4><ul>${forbLines(st,mode).map(x=>`<li class="flag">${esc(x)}</li>`).join("")}</ul></section>`:`<section><h4>Labels</h4><ul>${li_(hazard(n,mode))}</ul></section>
    <section><h4>Marks</h4><ul>${li_(marks(n,mode))}</ul></section>
    <section><h4>Packaging</h4><ul>${li_(packing(n,mode))}</ul></section>
-   <section><h4>Documents</h4><ul>${li_(docs(n,mode))}</ul></section>
+   <section><h4>Documents</h4><ul>${li_(docs(n,mode))}</ul></section>`}
    ${roleLines(n,mode).length?`<section><h4>For your role</h4><ul>${li_(roleLines(n,mode))}</ul></section>`:""}
    <section><h4>Watch for</h4><ul>${w.length?w.map(x=>`<li class="${x.flag?"flag":""}">${x.flag?"Red flag: ":""}${esc(x.name)}. ${esc(x.note||"")}</li>`).join(""):"<li>No specific red flags in this guide for this item.</li>"}</ul></section>
   </div>`;
 }
 function textCard(n,mode){
   const l=(h,a)=>a.length?h+"\n"+a.map(x=>"- "+x).join("\n"):"";
-  return [`${mode==="air"?"BY AIR (IATA DGR)":"BY SEA (IMDG CODE)"}`,n.custom?`Based on details entered by the user: UN${WZ.un[0]}, Class ${n.cd}, ${n.pg||"no PG"}${n.sub?", subsidiary "+n.sub:""}. Check against the SDS.`:"","Status: "+(status(n,mode)||"check"),l("Action needed",warns(n,mode)),l("Your answers",answers(n,mode)),l("Labels",hazard(n,mode)),l("Marks",marks(n,mode)),l("Packaging",packing(n,mode)),l("Documents",docs(n,mode)),l("For your role",roleLines(n,mode)),l("Watch for",watch(n,mode).map(x=>(x.flag?"RED FLAG: ":"")+x.name))].filter(Boolean).join("\n\n");
+  return [`${mode==="air"?"BY AIR (IATA DGR)":"BY SEA (IMDG CODE)"}`,n.custom?`Based on details entered by the user: UN${WZ.un[0]}, Class ${n.cd}, ${n.pg||"no PG"}${n.sub?", subsidiary "+n.sub:""}. Check against the SDS.`:"","Status: "+(status(n,mode)||"check"),l("Action needed",warns(n,mode)),l("Your answers",answers(n,mode)),...(forbLines(status(n,mode)||"",mode)?[l("Not accepted by air",forbLines(status(n,mode)||"",mode))]:[l("Labels",hazard(n,mode)),l("Marks",marks(n,mode)),l("Packaging",packing(n,mode)),l("Documents",docs(n,mode))]),l("For your role",roleLines(n,mode)),l("Watch for",watch(n,mode).map(x=>(x.flag?"RED FLAG: ":"")+x.name))].filter(Boolean).join("\n\n");
 }
 function pathName(n){return up(n).reverse().slice(1).map(x=>strip(x.name)).join(" › ");}
 const MS=()=>WZ.mode==="both"?["air","sea"]:[WZ.mode];
@@ -1395,7 +1399,7 @@ const ROLES=[
  {key:"carrier",k:"Carrier",i:"ti-plane",t:"Airline / shipping line",l:["Acceptance check of packages and documents","Loading and segregation","Informs the captain: NOTOC by air, DG manifest by sea"]},
  {key:"consignee",k:"Consignee",i:"ti-building-warehouse",t:"Consignee / importer",l:["Checks import permits before dispatch","Arranges DG-approved receiving, storage and handling","Shares local permit or labelling rules with the shipper"]}];
 const CHECKS=[
- {i:"ti-book",t:"Editions in force",d:"Air: IATA DGR 67th edition (2026), based on the ICAO Technical Instructions 2025–2026. Sea: IMDG Code amendment 42-24, mandatory since 1 January 2026; amendment 43-26 can be used from 2027 and becomes mandatory in 2028."},
+ {i:"ti-book",t:"Editions in force",d:"Air: IATA DGR 68th edition, in force from 1 January 2027, based on the ICAO Technical Instructions 2027–2028. Sea: IMDG Code amendment 42-24, mandatory since 1 January 2026; amendment 43-26 can be used from 2027 and becomes mandatory in 2028."},
  {i:"ti-world",t:"Variations",d:"By air, countries (State variations) and airlines (operator variations) can add stricter rules. Always check the variations for the route and the airline."},
  {i:"ti-alert-triangle",t:"Emergency response",d:"Keep a 24-hour emergency contact on the documents. By sea, the EmS emergency schedules apply. If a package is damaged or leaking: stop, isolate, follow the emergency procedure and do not load."},
  {i:"ti-lock",t:"Security",d:"Some DG, such as certain explosives, toxic and infectious substances and radioactive material, are \"high consequence\" goods that need a security plan. Restrict access and report anything suspicious."},

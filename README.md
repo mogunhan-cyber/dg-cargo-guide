@@ -5,6 +5,7 @@ A free, browser-based awareness guide to dangerous goods (DG) cargo by air and s
 - **Guide:** https://mogunhan-cyber.github.io/dg-cargo-guide/
 - **Awareness training:** https://mogunhan-cyber.github.io/dg-cargo-guide/DG_Training_Mohan_Ekanathan.html
 - **Labels & marks poster (A3):** https://mogunhan-cyber.github.io/dg-cargo-guide/DG_Labels_Poster_Mohan_Ekanathan.html
+- **QA report (PDF):** https://mogunhan-cyber.github.io/dg-cargo-guide/qa-report.pdf
 
 ## What it covers
 
@@ -14,6 +15,10 @@ A free, browser-based awareness guide to dangerous goods (DG) cargo by air and s
 - A labels and marks reference and a printable A3 poster
 - Who does what along the DG chain, and practical checks
 - A self-study awareness course with a 25-question self-check (no certificate issued)
+
+## Quality assurance
+
+Tested on 22 December 2026: every section and button, all 72 process tree links, 648 Find your path routes, the full training course and the poster print, on desktop, phone and dark mode. 14 findings were raised: 12 fixed and 2 needed no change. See [qa-report.pdf](qa-report.pdf).
 
 ## Important
 
